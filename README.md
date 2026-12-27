@@ -27,17 +27,31 @@
 
 ## Download
 
-[Liaq 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256 checksums](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Build from source](#build-from-source)
+Liaq is built from source. Pre-built installers are not yet available for this release.
 
-| Desktop               | Download                                                                                                                                                                                                                                   | First launch                                                                                                             |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
-| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-mac-arm64.zip)       | Open the DMG and drag Liaq to Applications.                                                                              |
-| Windows · x64         | [**Windows installer (.exe)**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `Liaq.exe`.                                                    |
-| Linux · x64           | [**AppImage**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-linux-x64.tar.gz)        | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./opensky`. |
+[Liaq 0.9.18 releases](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [Build from source](#build-from-source)
 
-**The Mac and Windows downloads are signed.** Apple also notarized the Mac app and disk image.
+| Desktop | First launch |
+|---------|--------------|
+| macOS · Apple Silicon | Build from source, then drag `Liaq.app` to Applications. |
+| Windows · x64 | Build from source, then run `Liaq.exe`. |
+| Linux · x64 | Build from source, install the [desktop tools](docs/linux.md), then run `./opensky`. |
 
-**A Windows PC with an ARM processor?** Use the same Windows download. It includes ARM programs for speech and the private AI, and Liaq picks them by itself.
+**Build from source**
+
+Use Node.js 24+. On Linux, install the [desktop tools](docs/linux.md) first.
+
+```sh
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
+cd liaq-desktop
+node scripts/check-lockfile.js
+npm ci --ignore-scripts
+npm start
+```
+
+**Build from source.** There are no pre-built, signed binaries for this release — build from source using the instructions above.
+
+**A Windows PC with an ARM processor?** Build from source — it includes ARM programs for speech and the private AI, and Liaq picks them by itself.
 
 **Updating from 0.8.0 or earlier?** Your AI, keys and settings stay. The app looks different and setup is new, so you may want to run **Settings → More → Set up again**. Leave Smart App Control enabled on Windows.
 
