@@ -22,7 +22,7 @@ artifacts:
   - path: 'dist\Liaq-*-win-x64.zip'
     name: Windows ZIP
 
-test: off
+test: false
 
 on_finish:
   - ps: |
