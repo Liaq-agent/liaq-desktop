@@ -285,7 +285,7 @@ test("the menu of a hidden Windows icon opens where it was clicked", () => {
   assert.equal(open().x, 587);
 });
 
-test("a click on the icon does what “Ask Opensky” does", () => {
+test("a click on the icon does what “Ask Liaq” does", () => {
   for (const platform of ["win32", "linux"]) {
     const trays = [];
     const windows = [];

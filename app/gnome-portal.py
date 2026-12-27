@@ -159,7 +159,7 @@ class Keyboard:
             elif char in keys:
                 codes.append(keys[char][0])
             elif ord(char) < 0x20 or ord(char) == 0x7F:
-                raise ValueError("Opensky can't type control characters.")
+                raise ValueError("Liaq can't type control characters.")
             else:
                 return None
         return codes
@@ -525,7 +525,7 @@ class Desktop:
     # Commands
 
     def leaving(self, message):
-        """Opensky is about to hide its bar, which covers this part of the display.
+        """Liaq is about to hide its bar, which covers this part of the display.
 
         GNOME sends a picture only when something changed, and at most 30 a second.
         The newest one can still show the bar after it's gone, so remember what is

@@ -1,27 +1,27 @@
 # Linux desktop timing test
 
-I wanted to see if I could change my wallpaper without saying a filename. The page shows three planets. I asked for “the one with the rings.” By the time I asked Opensky to copy it, there were three images in Downloads too.
+I wanted to see if I could change my wallpaper without saying a filename. The page shows three planets. I asked for “the one with the rings.” By the time I asked Liaq to copy it, there were three images in Downloads too.
 
 ## What actually ran
 
 I started with a fresh Debian 13 virtual machine running Xfce. I set [the gallery](../../docs/wallpapers/index.html) as Chromium’s startup page and put two other pictures in Downloads. I also put a copy of Daybreak in Pictures. The gallery was open to anyone on GitHub Pages during the recording. You can try it yourself.
 
-I ran the Linux build of Opensky in that machine. A generated male voice played through a virtual microphone. The playback script queued the next request as the task progressed. I kept my ChatGPT login on the host Mac, using a test connection over SSH between the guest app and [Opensky’s Codex client](../../app/codex.js). Only the guest’s screen and audio went into the task. I used GPT-6.3 Astra Fast with instructions to stay in the graphical interface and prefer keyboard shortcuts for files.
+I ran the Linux build of Liaq in that machine. A generated male voice played through a virtual microphone. The playback script queued the next request as the task progressed. I kept my ChatGPT login on the host Mac, using a test connection over SSH between the guest app and [Liaq’s Codex client](../../app/codex.js). Only the guest’s screen and audio went into the task. I used GPT-6.3 Astra Fast with instructions to stay in the graphical interface and prefer keyboard shortcuts for files.
 
-Opensky’s [Linux driver](../../app/linux.js) performed the model’s clicks and keystrokes. I didn’t supply coordinates, hand it a file path to the wallpaper or use a script to apply it. The start page is a deliberate shortcut. This tests picking the right image and working across apps, and skips searching the web for a gallery.
+Liaq’s [Linux driver](../../app/linux.js) performed the model’s clicks and keystrokes. I didn’t supply coordinates, hand it a file path to the wallpaper or use a script to apply it. The start page is a deliberate shortcut. This tests picking the right image and working across apps, and skips searching the web for a gallery.
 
 ## How long I waited
 
 The wait runs from the end of speech to the first action request. Opening a menu, checking the result and taking another action can add several seconds.
 
-| Spoken request | First action | Wait |
-| --- | --- | ---: |
-| “Open Chrome.” | Launch Chromium | 2.47 s |
-| “Let’s check out the space collection.” | Click Space collection | 3.05 s |
-| “Can you download the one with the rings?” | Click Download under Orbit | 3.42 s |
-| “Open my Downloads folder.” | Launch the file manager | 3.53 s |
-| “Copy that image over to Pictures.” | Select Orbit.jpg | 4.04 s |
-| “Now make that picture my wallpaper and show me the desktop.” | Right-click the copy | 3.57 s |
+| Spoken request                                                | First action               |   Wait |
+| ------------------------------------------------------------- | -------------------------- | -----: |
+| “Open Chrome.”                                                | Launch Chromium            | 2.47 s |
+| “Let’s check out the space collection.”                       | Click Space collection     | 3.05 s |
+| “Can you download the one with the rings?”                    | Click Download under Orbit | 3.42 s |
+| “Open my Downloads folder.”                                   | Launch the file manager    | 3.53 s |
+| “Copy that image over to Pictures.”                           | Select Orbit.jpg           | 4.04 s |
+| “Now make that picture my wallpaper and show me the desktop.” | Right-click the copy       | 3.57 s |
 
 **The median was 3.47 seconds.** For the last request the model had to read the menu, choose “Set as wallpaper” and minimize two windows. You can see all eight action batches in [run.json](run.json). The model answered “Wallpaper set. Desktop shown.” about nine seconds after I finished speaking.
 
@@ -67,7 +67,7 @@ The script prints a temporary directory containing the export and intermediate f
 
 ## Credits
 
-[OpenAI’s Skydive](https://openai.com/index/meet-skydive/) inspired Opensky. I built the app and made this independent demo with GPT-6.3 Astra in Codex. I used [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) with the `am_michael` and `am_fenrir` voices. The music, studio scene and [wallpapers](wallpapers.cpp) are original.
+[OpenAI’s Skydive](https://openai.com/index/meet-skydive/) inspired Liaq. I built the app and made this independent demo with GPT-6.3 Astra in Codex. I used [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) with the `am_michael` and `am_fenrir` voices. The music, studio scene and [wallpapers](wallpapers.cpp) are original.
 
 To render the planet from source, use a C++17 compiler and FFmpeg. The other palette indices are 0 for Tidal, 2 for Eclipse and 3 for Daybreak.
 

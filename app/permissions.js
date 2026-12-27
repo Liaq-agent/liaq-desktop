@@ -86,7 +86,7 @@ async function requestMicrophone(system, openSettings) {
     return;
   if (status === "denied" && openSettings) await openSettings();
   throw Error(
-    "Turn on Opensky in System Settings → Privacy & Security → Microphone. Then quit and reopen Opensky.",
+    "Turn on Liaq in System Settings → Privacy & Security → Microphone. Then quit and reopen Liaq.",
   );
 }
 // macOS ties a permission to an app's ID and its signature. If another build

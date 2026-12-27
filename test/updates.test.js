@@ -142,7 +142,7 @@ test("Chinese update prompts preserve version numbers and the choice to defer", 
     });
     await client.check();
     assert.equal(prompt.action, download);
-    assert.match(prompt.title, /Opensky 0\.10\.1/);
+    assert.match(prompt.title, /Liaq 0\.10\.1/);
     assert.match(prompt.text, /0\.6\.2/);
     assert.deepEqual(events, []);
   }
@@ -359,7 +359,7 @@ test("turning it off during the check stops before the download", async () => {
 });
 test("only an installed copy replaces itself", () => {
   const files = new Set([
-    "/Programs/Opensky/Uninstall Opensky.exe",
+    "/Programs/Liaq/Uninstall Liaq.exe",
     "/home/sam/Apps",
   ]);
   const installs = (platform, execPath, env = {}) =>
@@ -375,8 +375,8 @@ test("only an installed copy replaces itself", () => {
   // A disk image, or a download macOS runs from a read-only copy.
   assert.ok(!installs("darwin", "/Volumes/Opensky/" + app));
   assert.ok(!installs("darwin", "/private/var/x/AppTranslocation/1/d/" + app));
-  assert.ok(installs("win32", "/Programs/Opensky/Opensky.exe"));
-  assert.ok(!installs("win32", "/Downloads/Opensky/Opensky.exe"));
+  assert.ok(installs("win32", "/Programs/Liaq/Liaq.exe"));
+  assert.ok(!installs("win32", "/Downloads/Liaq/Liaq.exe"));
   const image = (folder) =>
     installs("linux", "/tmp/opensky", { APPIMAGE: folder + "/Opensky" });
   assert.ok(image("/home/sam/Apps"));

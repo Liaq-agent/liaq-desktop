@@ -220,7 +220,7 @@ const barRules = `
 if not opensky_quiet then
   local function rule(name, effects)
     effects.name = name
-    effects.match = { title = "^Opensky$", xwayland = true }
+    effects.match = { title = "^Liaq$", xwayland = true }
     return hl.window_rule(effects)
   end
   rule("opensky-steady", {

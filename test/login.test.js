@@ -327,7 +327,7 @@ test("Windows reports an entry disabled in Task Manager as off", () => {
   const login = new Login({
     platform: "win32",
     app,
-    execPath: "C:\\Opensky.exe",
+    execPath: "C:\\Liaq.exe",
   });
   assert.equal(login.enabled(), false);
 });
@@ -352,7 +352,7 @@ function fakeApp(initial = { openAtLogin: false }) {
 
 test("Windows login items use the packaged executable and --login at get and set", () => {
   const app = fakeApp();
-  const execPath = "C:\\Program Files\\Opensky\\Opensky.exe";
+  const execPath = "C:\\Program Files\\Liaq\\Liaq.exe";
   const login = new Login({
     platform: "win32",
     app,

@@ -277,7 +277,7 @@ test("what the app says before the bar can listen arrives once it can", () => {
   page.send = (...args) => got.push(args);
   const send = mail(page);
   // The bar can be painted, and shown, before its scripts run.
-  send("ui", "offer", { title: "Opensky asks less now" });
+  send("ui", "offer", { title: "Liaq asks less now" });
   send("ui", "opened");
   assert.deepEqual(got, []);
   page.emit("did-finish-load");

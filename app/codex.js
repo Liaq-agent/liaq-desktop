@@ -103,7 +103,7 @@ function command() {
     if (win && existsSync(js)) return ["node.exe", [js]];
   }
   throw Error(
-    "Sign in with ChatGPT in Settings first. Opensky adds the Codex CLI for you.",
+    "Sign in with ChatGPT in Settings first. Liaq adds the Codex CLI for you.",
   );
 }
 
@@ -328,7 +328,7 @@ class Subscription {
   }
   async start() {
     if (!(await this.server.account()))
-      throw Error("Sign in with ChatGPT in Opensky Settings.");
+      throw Error("Sign in with ChatGPT in Liaq Settings.");
     const cwd = tmpdir();
     const [{ data }, mcp_servers] = await Promise.all([
       this.server.request("model/list"),

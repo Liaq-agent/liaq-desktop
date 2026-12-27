@@ -72,20 +72,15 @@ function question(
   let details = "";
   let no = "Cancel";
   const pressing = () =>
-    tr(
-      where
-        ? "Opensky will press {keys} in {app}."
-        : "Opensky will press {keys}.",
-      {
-        keys: keyNames(step.text, platform),
-        app: where,
-      },
-    );
+    tr(where ? "Liaq will press {keys} in {app}." : "Liaq will press {keys}.", {
+      keys: keyNames(step.text, platform),
+      app: where,
+    });
   const clicking = () =>
     tr(
       where
-        ? "Opensky will click “{name}” in {app}."
-        : "Opensky will click “{name}”.",
+        ? "Liaq will click “{name}” in {app}."
+        : "Liaq will click “{name}”.",
       { name, app: where },
     );
   // What the click, key or text does, in the plainest terms we have.
@@ -94,7 +89,7 @@ function question(
     if (action === "press") return pressing();
     if (name) return clicking();
     return tr(
-      "Opensky can’t read what this button does. Check the picture first.",
+      "Liaq can’t read what this button does. Check the picture first.",
     );
   };
   if (browser && (action === "type" || action === "select")) {

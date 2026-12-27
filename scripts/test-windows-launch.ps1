@@ -1,9 +1,9 @@
 # Use on a clean release runner with no existing Opensky session.
 param([Parameter(Mandatory)][string]$Root)
 $ErrorActionPreference = 'Stop'
-$exe = Join-Path $Root 'Opensky.exe'
+$exe = Join-Path $Root 'Liaq.exe'
 $expected = Join-Path $Root 'resources\app.asar.unpacked\node_modules\@koromix\koffi-win32-x64\win32_x64\koffi.node'
-if (Get-Process -Name Opensky -ErrorAction SilentlyContinue) {
+if (Get-Process -Name Liaq -ErrorAction SilentlyContinue) {
   throw 'An existing Opensky instance would intercept this startup test.'
 }
 
@@ -44,7 +44,7 @@ try {
     Start-Sleep -Seconds 1
     $proc.Refresh()
     if ($proc.HasExited) { throw "Opensky exited on launch ($($proc.ExitCode))" }
-    if ($proc.MainWindowHandle -ne [IntPtr]::Zero -and $proc.MainWindowTitle -eq 'Opensky' -and
+    if ($proc.MainWindowHandle -ne [IntPtr]::Zero -and $proc.MainWindowTitle -eq 'Liaq' -and
         $expected -in @($proc.Modules | ForEach-Object { $_.FileName })) {
       $loaded = $true
       break
@@ -54,7 +54,7 @@ try {
   Start-Sleep -Seconds 3
   $proc.Refresh()
   if ($proc.HasExited) { throw "Opensky exited after loading Koffi" }
-  if ($proc.MainWindowTitle -ne 'Opensky') { throw 'Opensky setup closed on launch.' }
+  if ($proc.MainWindowTitle -ne 'Liaq') { throw 'Liaq setup closed on launch.' }
   if ((Get-FileHash -Algorithm SHA256 -LiteralPath $exe).Hash -ne $digest) {
     throw 'Opensky.exe changed on launch.'
   }

@@ -5,7 +5,7 @@ archive=${1:?Pass a macOS release ZIP}
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 ditto -x -k "$archive" "$work"
-app="$work/Opensky.app"
+app="$work/Liaq.app"
 test "$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$app/Contents/Info.plist")" = app.opensky.desktop
 test -n "$(/usr/libexec/PlistBuddy -c 'Print :NSMicrophoneUsageDescription' "$app/Contents/Info.plist")"
 for target in "$app" "$app/Contents/Frameworks/Opensky Helper.app" "$app/Contents/Frameworks/Opensky Helper (Renderer).app"; do
