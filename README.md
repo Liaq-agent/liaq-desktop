@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/KaiKie-labs/liaq-desktop"><img src="assets/icon.svg" width="600" alt="Liaq — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI."></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop"><img src="assets/icon.svg" width="600" style="border-radius: 24px;" alt="Liaq — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI."></a>
 </p>
 
 # The best open-source alternative to OpenAI Skydive
