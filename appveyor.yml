@@ -1,0 +1,31 @@
+version: 0.0.1.{build}
+image: Windows Server 2022
+
+environment:
+  nodejs_version: "24"
+
+install:
+  - ps: Install-Product node $env:nodejs_version
+  - node --version
+  - npm --version
+  - npm ci --ignore-scripts
+
+build_script:
+  - node scripts/whisper.js
+  - node scripts/llama.js
+  - node scripts/windows-helper.js
+  - npm run dist
+
+artifacts:
+  - path: 'dist\Liaq-*-win-x64-Setup.exe'
+    name: Windows Installer (NSIS)
+  - path: 'dist\Liaq-*-win-x64.zip'
+    name: Windows ZIP
+
+test: off
+
+on_finish:
+  - ps: |
+      Write-Host "AppVeyor build complete."
+      Write-Host "Download artifacts from the AppVeyor build artifacts tab."
+      Write-Host "Attach them to the GitHub release: https://github.com/Liaq-agent/liaq-desktop/releases/tag/v0.0.1"
