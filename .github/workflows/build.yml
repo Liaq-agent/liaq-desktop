@@ -20,33 +20,3 @@ jobs:
         with:
           name: win-installer
           path: dist/*
-
-  build-mac:
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-      - run: npm ci --ignore-scripts
-      - run: npm run servers
-      - run: npm run dist -- --mac
-      - uses: actions/upload-artifact@v4
-        with:
-          name: mac-installer
-          path: dist/*
-
-  build-linux:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 24
-      - run: npm ci --ignore-scripts
-      - run: npm run servers
-      - run: npm run dist -- --linux
-      - uses: actions/upload-artifact@v4
-        with:
-          name: linux-installer
-          path: dist/*

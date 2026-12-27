@@ -4,7 +4,7 @@
   "version": "0.9.18",
   "private": true,
   "description": "Control your desktop by voice or text",
-  "author": "Saad Kamal and Liaq contributors",
+  "author": "Saad Kamal",
   "main": "app/main.js",
   "scripts": {
     "start": "node scripts/start.js",
@@ -53,9 +53,7 @@
     "publish": {
       "provider": "generic",
       "url": "https://github.com/saadkamal/opensky/releases/latest/download/",
-      "publisherName": [
-        "Monstar Lab Pte Ltd"
-      ]
+      "publisherName": "Liaq"
     },
     "mac": {
       "extraResources": [
@@ -178,9 +176,6 @@
       "LICENSE"
     ],
     "compression": "normal",
-    "toolsets": {
-      "nsis": "1.2.1"
-    },
     "nsis": {
       "oneClick": true,
       "perMachine": false,
