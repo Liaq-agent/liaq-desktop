@@ -1,17 +1,17 @@
 [← Limbi](README.md) · română · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Cea mai bună alternativă cu sursă deschisă la OpenAI Skydive
 
 **Opensky este un agent AI gratuit pentru macOS, Windows și Linux.** Spune-i sau scrie-i ce aplicații să deschidă, unde să dea clic și ce să tasteze în ferestre diferite. Folosește [ChatGPT](#connections) prin Codex sau alege [Gemini Live](#connections). Cu [Ollama](#local) și [Whisper](#local) poți lucra fără internet.
 
-**[Descărcare și instalare](#download)** · [Demonstrație · 33 s](https://saadkamal.github.io/opensky/#demo) · [Prima pornire](#quick-start) · [Comparație între Opensky și OpenAI Skydive](#compare)
+**[Descărcare și instalare](#download)** · [Demonstrație · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Prima pornire](#quick-start) · [Comparație între Opensky și OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstrație · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstrație · 33 s"></a>
 </p>
 
 **„Îmi poți arăta recenziile?”** Opensky găsește o singură recenzie pe pagina aparatului foto roz și observă că se referă la modelul alb.
@@ -22,13 +22,13 @@
 
 ## Descărcare și instalare
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Compilare din codul sursă](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Compilare din codul sursă](#build-from-source)
 
 | Platforma | Descărcați | Instalarea |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Pe Mac, deschide fișierul DMG și trage Opensky în **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Pe Windows, rulează `Setup.exe`. Pentru ZIP portabil, extrage întregul dosar și lansează `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Pe Linux, instalează instrumentele, dezarhivează fișierul și rulează `./opensky`. [Ghidul Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Pe Mac, deschide fișierul DMG și trage Opensky în **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Pe Windows, rulează `Setup.exe`. Pentru ZIP portabil, extrage întregul dosar și lansează `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Pe Linux, instalează instrumentele, dezarhivează fișierul și rulează `./opensky`. [Ghidul Linux](../linux.md) |
 
 Caută actualizări în zona de notificare sau în **Settings → More → Updates**. Opensky descarcă versiunile noi de pe GitHub o dată pe zi și le instalează când îl închizi. Arhiva `tar.gz` o actualizezi singur.
 
@@ -38,13 +38,13 @@ Fișierele pentru macOS și Windows sunt semnate digital. Apple a verificat apli
 
 ## Demonstrație
 
-[![Opensky cumpără prin voce pe Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky cumpără prin voce pe Linux](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-În demonstrație, Opensky găsește un aparat foto Instax Mini 13 roz la JB Hi-Fi, deschide o recenzie și adaugă aparatul în coș când i se cere. Înregistrarea a fost realizată pe Linux cu ChatGPT și GPT-6.3 Astra în modul Fast. Rularea a durat 73 de secunde. În clipul de 33 de secunde au fost tăiate pauzele și au fost adăugate o voce sintetică și muzică. [Vizionează cu subtitrări](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+În demonstrație, Opensky găsește un aparat foto Instax Mini 13 roz la JB Hi-Fi, deschide o recenzie și adaugă aparatul în coș când i se cere. Înregistrarea a fost realizată pe Linux cu ChatGPT și GPT-6.3 Astra în modul Fast. Rularea a durat 73 de secunde. În clipul de 33 de secunde au fost tăiate pauzele și au fost adăugate o voce sintetică și muzică. [Vizionează cu subtitrări](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![A doua demonstrație · 3:40 · 2048 → LibreOffice → Excalidraw → fundalul desktopului](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![A doua demonstrație · 3:40 · 2048 → LibreOffice → Excalidraw → fundalul desktopului](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[A doua demonstrație · 3:40 · 2048 → LibreOffice → Excalidraw → fundalul desktopului](https://saadkamal.github.io/opensky/#stargazing)
+[A doua demonstrație · 3:40 · 2048 → LibreOffice → Excalidraw → fundalul desktopului](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Latență și arhitectură
 
-Opensky se ocupă direct de comenzile locale recunoscute. Pentru alte solicitări captează ecranul atunci când conexiunea aleasă are nevoie de o imagine. Articolul de inginerie explică decizia de capturare a ecranului, de ce mai multe modele păreau să rateze aceeași cutie de verificare și cum au fost efectuate testele audio și video live. [În interiorul lui Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky se ocupă direct de comenzile locale recunoscute. Pentru alte solicitări captează ecranul atunci când conexiunea aleasă are nevoie de o imagine. Articolul de inginerie explică decizia de capturare a ecranului, de ce mai multe modele păreau să rateze aceeași cutie de verificare și cum au fost efectuate testele audio și video live. [În interiorul lui Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 În simulare, fundalul s-a schimbat din albastru în roșu la jumătatea înregistrării vocale. Gemini Live a răspuns „roșu” la toate cele opt încercări, câte patru pentru fiecare model. Valorile sunt mediane ale apelurilor API reale cu voce sintetică. Conectarea are loc o singură dată pe sesiune. Al doilea timp se măsoară de la finalul vorbirii până la prima cerere de acțiune, înainte de clic sau apăsarea unei taste.
 
@@ -215,7 +215,7 @@ Aplicația, testele și pachetele au fost realizate cu [GPT-6.3 Astra](https://d
 Foloseşte Node.js 24 şi npm. Pe Linux, instalaţi mai întâi instrumentele desktop. [Ghidul Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Construiți și inspectați o aplicație despachetată pentru sistemul de operare actual. |
 | `npm run dist` | Construieşte instalatori şi arhive pentru sistemul ţintă. |
 
-Când raportezi o eroare, include sistemul de operare, intrarea pe care ai încercat-o și ce s-a întâmplat. Ghidul contributiv explică controalele desktop, recunoașterea de comenzi, sesiunile de model și verificările de eliberare. [Raportaţi o problemă](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Ghidul contributiv](../../CONTRIBUTING.md)
+Când raportezi o eroare, include sistemul de operare, intrarea pe care ai încercat-o și ce s-a întâmplat. Ghidul contributiv explică controalele desktop, recunoașterea de comenzi, sesiunile de model și verificările de eliberare. [Raportaţi o problemă](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Ghidul contributiv](../../CONTRIBUTING.md)
 
 ## Licență
 

@@ -1,17 +1,17 @@
 [← Tillar](README.md) · O‘zbek · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — OpenAI Skydive uchun eng yaxshi ochiq kodli muqobil
 
 **Opensky — macOS, Windows va Linux uchun bepul sun’iy intellekt yordamchisi.** Ovoz yoki matn orqali undan ilovalarni ochish, turli oynalarda tugmalarni bosish va matn kiritishni so‘rang. [ChatGPT](#connections)’dan Codex orqali foydalaning yoki [Gemini Live](#connections)’ni tanlang. Internetsiz ishlash uchun [Ollama](#local) va [Whisper](#local)’dan foydalaning.
 
-**[Yuklab olish](#download)** · [Ovoz bilan xarid qilish · 33 s](https://saadkamal.github.io/opensky/#demo) · [Tez boshlash](#quick-start) · [Opensky va OpenAI Skydive taqqoslanishi](#compare)
+**[Yuklab olish](#download)** · [Ovoz bilan xarid qilish · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Tez boshlash](#quick-start) · [Opensky va OpenAI Skydive taqqoslanishi](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Ovoz bilan xarid qilish · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Ovoz bilan xarid qilish · 33 s"></a>
 </p>
 
 **“Sharhlarni ko‘rsata olasanmi?”** Opensky pushti kamera sahifasidagi yagona sharh oq model haqida ekanini payqaydi.
@@ -22,15 +22,15 @@
 
 ## Yuklab olish
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Yangilanishlarni tizim panelidan yoki **Settings → More → Updates** bo‘limidan qidiring. Opensky kuniga bir marta GitHub’dan yangi versiyalarni oladi va uni yopganingizda o‘rnatadi. `tar.gz` arxivini o‘zingiz yangilaysiz.
 
 | OS | Yuklab olish | O‘rnatish |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG faylini ochib, Opensky’ni **Applications** jildiga torting. |
-| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | O‘rnatkichni ishga tushiring. ZIP arxivini to‘liq ochib, `Opensky.exe` faylini ishga tushiring. |
-| Linux · x64 · 0.9.18 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | AppImage uchun `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · [Ish stoli vositalarini](../linux.md) o‘rnating, arxivni oching va `./opensky` buyrug‘ini bajaring. |
+| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG faylini ochib, Opensky’ni **Applications** jildiga torting. |
+| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | O‘rnatkichni ishga tushiring. ZIP arxivini to‘liq ochib, `Opensky.exe` faylini ishga tushiring. |
+| Linux · x64 · 0.9.18 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | AppImage uchun `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · [Ish stoli vositalarini](../linux.md) o‘rnating, arxivni oching va `./opensky` buyrug‘ini bajaring. |
 
 Mac va Windows yuklamalari raqamli imzolangan. Apple Mac ilovasi va disk tasvirini notarial tekshiruvdan o‘tkazgan. Omarchy / Hyprland ishlatganda faqat bitta ekranni faol qoldiring. X11 uchun `xdotool` ishlatiladi.
 
@@ -38,13 +38,13 @@ Mac va Windows yuklamalari raqamli imzolangan. Apple Mac ilovasi va disk tasviri
 
 ## Ovoz bilan xarid qilish
 
-Opensky’dan JB Hi-Fi saytida pushti Instax Mini 13 kamerani topishni, sharhlarni ochishni va uni savatga qo‘shishni so‘radim. Seans shu yerda tugadi. Subtitrli video 33 soniya. ChatGPT va GPT-6.3 Astra **Fast** bilan Linux’dagi seans 73 soniya davom etgan. Videoda tanaffuslarni qisqartirdim, sun’iy ovoz va musiqa qo‘shdim. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Opensky’dan JB Hi-Fi saytida pushti Instax Mini 13 kamerani topishni, sharhlarni ochishni va uni savatga qo‘shishni so‘radim. Seans shu yerda tugadi. Subtitrli video 33 soniya. ChatGPT va GPT-6.3 Astra **Fast** bilan Linux’dagi seans 73 soniya davom etgan. Videoda tanaffuslarni qisqartirdim, sun’iy ovoz va musiqa qo‘shdim. [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Ovoz bilan xarid qilish](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Ovoz bilan xarid qilish](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[![Ish stoli namoyishi · 3 daqiqa 40 soniya · 2048 → LibreOffice → Excalidraw → fon rasmi](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Ish stoli namoyishi · 3 daqiqa 40 soniya · 2048 → LibreOffice → Excalidraw → fon rasmi](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Ish stoli namoyishi · 3 daqiqa 40 soniya · 2048 → LibreOffice → Excalidraw → fon rasmi](https://saadkamal.github.io/opensky/#stargazing)
+[Ish stoli namoyishi · 3 daqiqa 40 soniya · 2048 → LibreOffice → Excalidraw → fon rasmi](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Javob tezligi
 
-Ilova qachon ekran tasvirini olishi, nega bir necha model ayni belgilash katagini topolmagani va jonli ovoz hamda video sinovidan nimalarni bilib olganimni yozdim. [Texnik maqola](https://saadkamal.github.io/opensky/inside-opensky/)
+Ilova qachon ekran tasvirini olishi, nega bir necha model ayni belgilash katagini topolmagani va jonli ovoz hamda video sinovidan nimalarni bilib olganimni yozdim. [Texnik maqola](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Skydive ishlayotganda ovoz va ekranni kuzatadi. Butun ish stoli seansi uchun ochiq OpenAI API topmadim. Gemini Live ishlash paytida yangilanishlarni uzatadi, ammo video soniyasiga bir kadr bilan cheklangan. Opensky avval ichki buyruqni tekshiradi va kerak bo‘lsa, ekranni tasvirga oladi.
 
@@ -190,9 +190,9 @@ Ekran yoki mikrofon uzatilayotgan bo‘lsa, avval **Stop** tugmasini bosing. `op
 
 ## Muammolarni hal qilish
 
-Ovoz Mac va Windows’da tayyor keladi. U yerda nutqingiz odatda o‘z kompyuteringizda matnga aylanadi. Jonli suhbatda ovozingiz o‘sha AI’ga boradi. **Turn speech into text on this computer** o‘chiq bo‘lsa, ChatGPT ham sizni bevosita eshitadi. Linux’da boshida shunday. Gapirishdan oldin **Settings → Voice** bo‘limiga qarang. Mikrofon o‘chiq bo‘lsa, **Settings → Access** ni oching. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Ovoz Mac va Windows’da tayyor keladi. U yerda nutqingiz odatda o‘z kompyuteringizda matnga aylanadi. Jonli suhbatda ovozingiz o‘sha AI’ga boradi. **Turn speech into text on this computer** o‘chiq bo‘lsa, ChatGPT ham sizni bevosita eshitadi. Linux’da boshida shunday. Gapirishdan oldin **Settings → Voice** bo‘limiga qarang. Mikrofon o‘chiq bo‘lsa, **Settings → Access** ni oching. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,7 +203,7 @@ Ilova, sinovlar va uch platforma paketlari Codex’dagi [GPT-6.3 Astra](https://
 Node.js 24 va npm ishlating. Linux uchun avval [ish stoli vositalarini](../linux.md) o‘rnating.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start

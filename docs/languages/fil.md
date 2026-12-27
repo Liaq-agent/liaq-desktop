@@ -1,17 +1,17 @@
 [← Mga wika](README.md) · Filipino · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Ang pinakamahusay na open-source na alternatibo sa OpenAI Skydive
 
 **Ang Opensky ay libreng AI assistant para sa macOS, Windows at Linux.** Sabihin o i-type kung aling app ang bubuksan, saan magki-click at ano ang ita-type sa iba’t ibang window. Gamitin ang [ChatGPT](#connections) sa pamamagitan ng Codex o piliin ang [Gemini Live](#connections). Para magamit ito offline, piliin ang [Ollama](#local) at [Whisper](#local).
 
-**[I-download](#download)** · [Pamimili gamit ang boses · 33 s](https://saadkamal.github.io/opensky/#demo) · [Pagsisimula](#quick-start) · [Paghahambing ng Opensky at OpenAI Skydive](#compare)
+**[I-download](#download)** · [Pamimili gamit ang boses · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Pagsisimula](#quick-start) · [Paghahambing ng Opensky at OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Pamimili gamit ang boses · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Pamimili gamit ang boses · 33 s"></a>
 </p>
 
 **“Puwede mo bang ipakita ang mga review?”** Napansin ng Opensky na ang nag-iisang review sa pahina ng pink na camera ay para sa puting modelo.
@@ -22,15 +22,15 @@
 
 ## I-download
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Maghanap ng update sa tray o sa **Settings → More → Updates**. Kumukuha ang Opensky ng mga bagong bersyon mula sa GitHub isang beses bawat araw at ini-install ang mga ito kapag isinara mo ito. Ikaw ang mag-a-update ng `tar.gz`.
 
 | OS | I-download | Pag-install |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Buksan ang DMG at i-drag ang Opensky sa **Applications**. |
-| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Patakbuhin ang installer. Kung ZIP ang gamit, i-extract ang buong folder at buksan ang `Opensky.exe`. |
-| Linux · x64 · 0.9.18 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Para sa AppImage `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · I-install ang [desktop tools](../linux.md), i-extract ang archive at patakbuhin ang `./opensky`. |
+| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Buksan ang DMG at i-drag ang Opensky sa **Applications**. |
+| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Patakbuhin ang installer. Kung ZIP ang gamit, i-extract ang buong folder at buksan ang `Opensky.exe`. |
+| Linux · x64 · 0.9.18 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Para sa AppImage `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · I-install ang [desktop tools](../linux.md), i-extract ang archive at patakbuhin ang `./opensky`. |
 
 May digital signature ang mga download para sa Mac at Windows. Na-notaryo rin ng Apple ang Mac app at disk image. Sa Omarchy / Hyprland, isang display lang ang dapat na aktibo. Gumagamit ang X11 ng `xdotool`.
 
@@ -38,13 +38,13 @@ May digital signature ang mga download para sa Mac at Windows. Na-notaryo rin ng
 
 ## Pamimili gamit ang boses
 
-Hiniling ko sa Opensky na hanapin ang pink na Instax Mini 13 sa JB Hi-Fi, buksan ang mga review, at ilagay ang camera sa cart bago huminto. May caption ang 33 segundong video. Tumagal ng 73 segundo ang aktuwal na gawain sa Linux gamit ang ChatGPT at GPT-6.3 Astra **Fast**. Pinaikli ko ang mga paghihintay at nilagyan ng sintetikong voiceover at musika. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Hiniling ko sa Opensky na hanapin ang pink na Instax Mini 13 sa JB Hi-Fi, buksan ang mga review, at ilagay ang camera sa cart bago huminto. May caption ang 33 segundong video. Tumagal ng 73 segundo ang aktuwal na gawain sa Linux gamit ang ChatGPT at GPT-6.3 Astra **Fast**. Pinaikli ko ang mga paghihintay at nilagyan ng sintetikong voiceover at musika. [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Pamimili gamit ang boses](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Pamimili gamit ang boses](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[![Demo sa desktop · 3 minuto 40 segundo · 2048 → LibreOffice → Excalidraw → wallpaper](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Demo sa desktop · 3 minuto 40 segundo · 2048 → LibreOffice → Excalidraw → wallpaper](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Demo sa desktop · 3 minuto 40 segundo · 2048 → LibreOffice → Excalidraw → wallpaper](https://saadkamal.github.io/opensky/#stargazing)
+[Demo sa desktop · 3 minuto 40 segundo · 2048 → LibreOffice → Excalidraw → wallpaper](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Bilis ng pagtugon
 
-Isinulat ko kung kailan kumukuha ng screenshot ang app, kung bakit sabay-sabay na mintis sa isang checkbox ang ilang modelo, at kung ano ang nakita ko sa live na audio at video. [Artikulo tungkol sa app](https://saadkamal.github.io/opensky/inside-opensky/)
+Isinulat ko kung kailan kumukuha ng screenshot ang app, kung bakit sabay-sabay na mintis sa isang checkbox ang ilang modelo, at kung ano ang nakita ko sa live na audio at video. [Artikulo tungkol sa app](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Nakikinig at tumitingin ang Skydive habang kumikilos. Wala akong nahanap na pampublikong OpenAI API para sa buong desktop session. Patuloy na nakakatanggap ng updates ang Gemini Live, hanggang isang frame bawat segundo. Tinitingnan muna ng Opensky kung built-in ang utos at saka kumukuha ng screenshot kung kailangan.
 
@@ -190,9 +190,9 @@ Pinapalitan ng `screenshot` ng larawan ang laman ng clipboard. Nagsa-save ang `r
 
 ## Kapag may problema
 
-Kasama na ang boses sa Mac at Windows. Doon, karaniwang ginagawang teksto ang sinasabi mo sa sarili mong computer. Sa live na usapan, napupunta ang boses mo sa AI na iyon. Direkta ka ring naririnig ng ChatGPT kapag naka-off ang **Turn speech into text on this computer**, gaya sa simula sa Linux. Tingnan ang **Settings → Voice** bago magsalita. Kung naka-off ang mikropono, buksan ang **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Kasama na ang boses sa Mac at Windows. Doon, karaniwang ginagawang teksto ang sinasabi mo sa sarili mong computer. Sa live na usapan, napupunta ang boses mo sa AI na iyon. Direkta ka ring naririnig ng ChatGPT kapag naka-off ang **Turn speech into text on this computer**, gaya sa simula sa Linux. Tingnan ang **Settings → Voice** bago magsalita. Kung naka-off ang mikropono, buksan ang **Settings → Access**. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,7 +203,7 @@ Ginamit ang [GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.
 Gamitin ang Node.js 24 at npm. Sa Linux, i-install muna ang [desktop tools](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start

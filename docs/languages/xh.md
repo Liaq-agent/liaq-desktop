@@ -1,17 +1,17 @@
 [← Iilwimi](README.md) · isiXhosa · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Eyona nkqubo ivulelekileyo inokuthatha indawo ye-OpenAI Skydive
 
 **IOpensky ngumncedisi we-AI wasimahla we-macOS, Windows ne-Linux.** Mcele ngelizwi okanye ngokubhala ukuba avule ii-app, acofe amaqhosha aze achwetheze kwiifestile ezahlukeneyo. Sebenzisa i[ChatGPT](#connections) ngeCodex okanye ukhethe i[Gemini Live](#connections). Ukuba awunayo i-intanethi, sebenzisa i[Ollama](#local) ne[Whisper](#local).
 
-**[Khuphela](#download)** · [Thenga ngelizwi · 33 s](https://saadkamal.github.io/opensky/#demo) · [Qalisa ukusebenzisa](#quick-start) · [Umahluko phakathi kweOpensky neOpenAI Skydive](#compare)
+**[Khuphela](#download)** · [Thenga ngelizwi · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Qalisa ukusebenzisa](#quick-start) · [Umahluko phakathi kweOpensky neOpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Thenga ngelizwi · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Thenga ngelizwi · 33 s"></a>
 </p>
 
 **“Ungandibonisa izimvo zabathengi?”** I-Opensky iphawula ukuba ekuphela koluvo olukwiphepha lekhamera epinki lumalunga nekhamera emhlophe.
@@ -22,13 +22,13 @@
 
 ## Khuphela
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Inkqubo | Khuphela | Ufakelo |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Vula i-DMG, utsalele i-Opensky kwifolda ethi **Applications**. |
-| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Qalisa i-`Setup.exe`. Ukuba ukhethe i-ZIP, khupha yonke ifolda uze uvule i-`Opensky.exe`. |
-| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Faka [izixhobo zedesktop](../linux.md), khupha iifayile uze usebenzise `./opensky`. Ukuqalisa i-AppImage (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Vula i-DMG, utsalele i-Opensky kwifolda ethi **Applications**. |
+| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Qalisa i-`Setup.exe`. Ukuba ukhethe i-ZIP, khupha yonke ifolda uze uvule i-`Opensky.exe`. |
+| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Faka [izixhobo zedesktop](../linux.md), khupha iifayile uze usebenzise `./opensky`. Ukuqalisa i-AppImage (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
 
 Iipakethe zeMac neWindows zisayiniwe. I-Apple iqinisekise usetyenziso lweMac nomfanekiso wediski. I-X11 isebenzisa `xdotool`. Kwi-Omarchy landela isikhokelo seHyprland sokwenza ibha idade nokuseta iindlela ezimfutshane. IHyprland ifuna isikrini esinye esisebenzayo.
 
@@ -77,13 +77,13 @@ Cofa **Stop** ebharini okanye kwitreyi ukuvala umsinga ngaphambi kokuchwetheza u
 
 Kumboniso iOpensky yafumana i-Instax Mini 13 epinki kwi-JB Hi-Fi, yavula uphononongo, yafaka ikhamera kwibhaskithi xa iceliwe. Umsebenzi weLinux nge-GPT-6.3 Astra ne-**Fast** uthathe imizuzwana engama-73. Ukulinda kusikiwe, kongezwa ilizwi nomculo.
 
-[![Thenga ngelizwi · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Thenga ngelizwi · 33 s](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[**Thenga ngelizwi · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Thenga ngelizwi · 33 s**](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → umfanekiso omtsha wedesktop](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → umfanekiso omtsha wedesktop](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → umfanekiso omtsha wedesktop**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → umfanekiso omtsha wedesktop**](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 ### Iifestile zeOpensky
 
@@ -175,7 +175,7 @@ KwiM3 Max ene-48 GB, iWhisper esele ilungile icele ukuskrola emva kwe-369 ms uku
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ I-Opensky isimahla. Imiyalelo neemodeli zasekhompyutheni azinantlawulo ye-API. I
 
 ## Sombulula iingxaki
 
-Ilizwi liquka kwiMac nakwiWindows. Apho, intetho yakho ngokuqhelekileyo iguqulwa ibe ngumbhalo kwikhompyutha yakho. Kwincoko ephilayo, ilizwi lakho liya kuloo AI. IChatGPT nayo ikuva ngokuthe ngqo ukuba **Turn speech into text on this computer** icimile, njengoko kunjalo ekuqaleni kwiLinux. Jonga **Settings → Voice** ngaphambi kokuthetha. Ukuba imakrofoni icimile, vula **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Ilizwi liquka kwiMac nakwiWindows. Apho, intetho yakho ngokuqhelekileyo iguqulwa ibe ngumbhalo kwikhompyutha yakho. Kwincoko ephilayo, ilizwi lakho liya kuloo AI. IChatGPT nayo ikuva ngokuthe ngqo ukuba **Turn speech into text on this computer** icimile, njengoko kunjalo ekuqaleni kwiLinux. Jonga **Settings → Voice** ngaphambi kokuthetha. Ukuba imakrofoni icimile, vula **Settings → Access**. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,7 +207,7 @@ Inkqubo, iimvavanyo neepakethe zenziwe nge-[GPT-6.3 Astra](https://developers.op
 Sebenzisa iNode.js 24 ne-npm. KwiLinux faka [izixhobo zedesktop](../linux.md) kuqala.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -217,6 +217,6 @@ Sebenzisa `npm run check` kwifomathi neemvavanyo zangaphandle kwe-intanethi, `np
 
 ## Igalelo nelayisenisi
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 I-Opensky yiprojekthi ezimeleyo enelayisenisi ye-MIT. Ungayisebenzisa, uyitshintshe, wenze ikopi yakho. Akukho akhawunti yeOpensky okanye iseva yabucala efunekayo. Iinkonzo zangaphandle zinemigaqo yazo. Ilungelo lokushicilela 2026 Saad Kamal nabaxhasi beOpensky.

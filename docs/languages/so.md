@@ -1,17 +1,17 @@
 [← Luqadaha](README.md) · Soomaali · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Beddelka ugu fiican ee OpenAI Skydive ee koodhkiisu furan yahay
 
 **Opensky waa kaaliye AI oo bilaash ah oo ku shaqeeya macOS, Windows iyo Linux.** Cod ama qoraal ku weydii inuu furo barnaamijyo, gujiyo badhamo ama wax ku qoro daaqado kala duwan. Adeegso [ChatGPT](#connections) adigoo maraya Codex ama dooro [Gemini Live](#connections). Si aad u shaqayso internet la’aan, adeegso [Ollama](#local) iyo [Whisper](#local).
 
-**[Soo dejiso](#download)** · [Cod ku dukaamayso · 33 s](https://saadkamal.github.io/opensky/#demo) · [Bilowga](#quick-start) · [Isbarbardhigga Opensky iyo OpenAI Skydive](#compare)
+**[Soo dejiso](#download)** · [Cod ku dukaamayso · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Bilowga](#quick-start) · [Isbarbardhigga Opensky iyo OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Cod ku dukaamayso · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Cod ku dukaamayso · 33 s"></a>
 </p>
 
 **“Ma i tusi kartaa faallooyinka macaamiisha?”** Opensky wuxuu ogaadaa in faallada keliya ee ku jirta bogga kamaradda casaanka khafiifka ah ay ku saabsan tahay nooca cad.
@@ -22,13 +22,13 @@
 
 ## Soo dejiso
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Nidaamka | Soo dejiso | Rakibidda |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Fur DMG, kadib Opensky u jiid galka **Applications**. |
-| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Socodsii `Setup.exe`. Haddii aad ZIP adeegsato, soo saar galka oo dhan kadib fur `Opensky.exe`. |
-| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Rakib [qalabka shaashadda](../linux.md), fur xidhmada, kadib socodsii `./opensky`. Si aad u socodsiiso AppImage (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Fur DMG, kadib Opensky u jiid galka **Applications**. |
+| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Socodsii `Setup.exe`. Haddii aad ZIP adeegsato, soo saar galka oo dhan kadib fur `Opensky.exe`. |
+| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Rakib [qalabka shaashadda](../linux.md), fur xidhmada, kadib socodsii `./opensky`. Si aad u socodsiiso AppImage (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
 
 Xidhmooyinka Mac iyo Windows waa la saxeexay. Apple waxay ansixisay barnaamijka Mac iyo sawirka diskiisa. X11 wuxuu adeegsadaa `xdotool`. Omarchy, ka eeg hagaha Hyprland sida loo sabbeeyo baarka loona dejiyo furayaasha gaagaaban. Hyprland wuxuu u baahan yahay hal shaashad oo shaqaynaysa.
 
@@ -77,13 +77,13 @@ Dooro **Stop** baarka ama saxanka nidaamka si aad u joojiso gudbinta ka hor inta
 
 Bandhiggu wuxuu tusayaa Opensky oo JB Hi-Fi ka helaya Instax Mini 13 casaan khafiif ah, furaya faallooyinka, dabadeedna ku daraya dambiisha marka la codsado. Tijaabada Linux, GPT-6.3 Astra iyo **Fast** waxay qaadatay 73 ilbiriqsi. Hakadyada waa la jaray, cod iyo muusigna waa lagu daray.
 
-[![Cod ku dukaamayso · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Cod ku dukaamayso · 33 s](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[**Cod ku dukaamayso · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Cod ku dukaamayso · 33 s**](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → sawir cusub oo shaashadda ah](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → sawir cusub oo shaashadda ah](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → sawir cusub oo shaashadda ah**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → sawir cusub oo shaashadda ah**](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 ### Daaqadaha Opensky
 
@@ -175,7 +175,7 @@ M3 Max oo 48 GB RAM leh, Whisper oo diyaar ah wuxuu amarka rogista ku jawaabay 3
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Opensky waa bilaash. Amarrada iyo moodeellada gudaha ma laha kharash API. ChatGP
 
 ## Xallinta ciladaha
 
-Codku wuu ku jiraa Mac iyo Windows. Halkaas, hadalkaaga caadi ahaan waxaa loo beddelaa qoraal kombiyuutarkaaga gudihiisa. Wada hadalka tooska ah, codkaagu wuxuu tagaa AI-gaas. ChatGPT sidoo kale si toos ah ayuu kuu maqlaa haddii **Turn speech into text on this computer** damsan yahay, sida uu bilowga ku yahay Linux. Eeg **Settings → Voice** ka hor intaadan hadlin. Haddii makarafoonku damsan yahay, fur **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Codku wuu ku jiraa Mac iyo Windows. Halkaas, hadalkaaga caadi ahaan waxaa loo beddelaa qoraal kombiyuutarkaaga gudihiisa. Wada hadalka tooska ah, codkaagu wuxuu tagaa AI-gaas. ChatGPT sidoo kale si toos ah ayuu kuu maqlaa haddii **Turn speech into text on this computer** damsan yahay, sida uu bilowga ku yahay Linux. Eeg **Settings → Voice** ka hor intaadan hadlin. Haddii makarafoonku damsan yahay, fur **Settings → Access**. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,7 +207,7 @@ Barnaamijka, tijaabooyinka iyo xidhmooyinka waxaa lagu sameeyay [GPT-6.3 Astra](
 Isticmaal Node.js 24 iyo npm. Linux marka hore ku rakib [qalabka shaashadda](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -217,6 +217,6 @@ npm start
 
 ## Wax ku biirinta iyo shatiga
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Opensky waa mashruuc madaxbannaan oo leh shatiga MIT. Waad adeegsan kartaa, beddeli kartaa, nuqulkaagana samayn kartaa. Akoon Opensky ama seerfar gaar ah looma baahna. Adeegyada iyo moodeellada kale waxay leeyihiin shuruudahooda. Xuquuqda daabacaadda 2026 Saad Kamal iyo wax ku biiriyeyaasha Opensky.

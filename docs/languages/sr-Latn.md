@@ -1,17 +1,17 @@
 [← Jezici](README.md) · srpski (latinica) · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Najbolja alternativa otvorenog koda za OpenAI Skydive
 
 **Opensky je besplatan AI asistent za macOS, Windows i Linux.** Reci mu ili napiši koje aplikacije da otvori, gde da klikne i šta da upiše u različite prozore. Koristi [ChatGPT](#connections) preko Codexa ili izaberi [Gemini Live](#connections). Za rad bez interneta koristi [Ollama](#local) i [Whisper](#local).
 
-**[Preuzimanje i instalacija](#download)** · [Demonstracija · 33 s](https://saadkamal.github.io/opensky/#demo) · [Prvo pokretanje](#quick-start) · [Poređenje aplikacija Opensky i OpenAI Skydive](#compare)
+**[Preuzimanje i instalacija](#download)** · [Demonstracija · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Prvo pokretanje](#quick-start) · [Poređenje aplikacija Opensky i OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstracija · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstracija · 33 s"></a>
 </p>
 
 **„Možeš li da mi pokažeš recenzije?“** Opensky primećuje da se jedina recenzija na stranici ružičastog fotoaparata odnosi na beli model.
@@ -22,13 +22,13 @@
 
 ## Preuzimanje i instalacija
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Kompajliranje iz izvornog koda](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Kompajliranje iz izvornog koda](#build-from-source)
 
 | Platforma | Preuzmite | Instalacija |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Mac računaru prevuci Opensky iz DMG datoteke u fasciklu **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Na Windowsu pokreni `Setup.exe`. Za prenosivi ZIP, izvadite celu fascinu i pokrenute `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Na Linuxu instaliraj potrebne alate, raspakuj arhivu i pokreni `./opensky`. [Linuks vodič](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Mac računaru prevuci Opensky iz DMG datoteke u fasciklu **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Na Windowsu pokreni `Setup.exe`. Za prenosivi ZIP, izvadite celu fascinu i pokrenute `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Na Linuxu instaliraj potrebne alate, raspakuj arhivu i pokreni `./opensky`. [Linuks vodič](../linux.md) |
 
 Ažuriranja potražite u sistemskoj paleti ili u **Settings → More → Updates**. Opensky jednom dnevno preuzima nove verzije sa GitHub-a i instalira ih kad ga zatvorite. Arhivu `tar.gz` ažurirate sami.
 
@@ -38,13 +38,13 @@ Datoteke za macOS i Windows imaju digitalni potpis. Apple je proverio aplikaciju
 
 ## Demonstracija
 
-[![Opensky kupuje glasnim putem na Linuksu](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky kupuje glasnim putem na Linuksu](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-Na demonstraciji Opensky pronalazi roze Instax Mini 13 u prodavnici JB Hi-Fi, otvara recenziju i na zahtev dodaje fotoaparat u korpu. Snimak je nastao na Linuxu koristeći ChatGPT i GPT-6.3 Astra u režimu Fast. Izvršavanje je trajalo 73 sekunde. U snimku od 33 sekunde skraćene su pauze i dodati su sintetički glas i muzika. [Pogledaj sa titlovima](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Na demonstraciji Opensky pronalazi roze Instax Mini 13 u prodavnici JB Hi-Fi, otvara recenziju i na zahtev dodaje fotoaparat u korpu. Snimak je nastao na Linuxu koristeći ChatGPT i GPT-6.3 Astra u režimu Fast. Izvršavanje je trajalo 73 sekunde. U snimku od 33 sekunde skraćene su pauze i dodati su sintetički glas i muzika. [Pogledaj sa titlovima](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Druga demonstracija · 3:40 · 2048 → LibreOffice → Excalidraw → pozadina](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Druga demonstracija · 3:40 · 2048 → LibreOffice → Excalidraw → pozadina](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Druga demonstracija · 3:40 · 2048 → LibreOffice → Excalidraw → pozadina](https://saadkamal.github.io/opensky/#stargazing)
+[Druga demonstracija · 3:40 · 2048 → LibreOffice → Excalidraw → pozadina](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Kašnjenje i arhitektura
 
-Opensky direktno upravlja lokalnim komandama. Za druge zahteve on snima ekran kada je izabranim povezivanjem potrebna slika. Inženjerski članak objašnjava odluku o skrinšotu, zašto je nekoliko modela izgledalo da nedostaje ista kutija za proverenje i kako su se radili živo audio i video testovi. [U Openskiju](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky direktno upravlja lokalnim komandama. Za druge zahteve on snima ekran kada je izabranim povezivanjem potrebna slika. Inženjerski članak objašnjava odluku o skrinšotu, zašto je nekoliko modela izgledalo da nedostaje ista kutija za proverenje i kako su se radili živo audio i video testovi. [U Openskiju](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Na simuliranoj radnoj površini pozadina je prešla iz plave u crvenu na polovini glasovnog snimka. Gemini Live je odgovorio „crvena” u svih osam pokušaja, četiri po modelu. Vrednosti su medijane stvarnih API poziva sa sintetičkim govorom. Veza se uspostavlja jednom po sesiji. Drugo vreme se meri od kraja govora do prvog zahteva za radnju, pre klika ili pritiska tastera.
 
@@ -215,7 +215,7 @@ Aplikacija, testovi i paketi napravljeni su uz [GPT-6.3 Astra](https://developer
 Koristite Node.js 24 i npm. Na Linuksu, prvo instalirajte računske alate. [Linuks vodič](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Izgradite i pregledajte nepakovanu aplikaciju za trenutni operativni sistem. |
 | `npm run dist` | Izgradite instalatere i arhive za ciljni sistem. |
 
-Kada prijavite grešku, uključite svoj operativni sistem, ulaz koji ste pokušali i šta se dogodilo. U vodič koji doprinosi objašnjava draйvere za desktop, prepoznavanje komanda, sesije modeli i provere puštanja. [Izvesti problem](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Ulogajući vodič](../../CONTRIBUTING.md)
+Kada prijavite grešku, uključite svoj operativni sistem, ulaz koji ste pokušali i šta se dogodilo. U vodič koji doprinosi objašnjava draйvere za desktop, prepoznavanje komanda, sesije modeli i provere puštanja. [Izvesti problem](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Ulogajući vodič](../../CONTRIBUTING.md)
 
 ## Licenca
 

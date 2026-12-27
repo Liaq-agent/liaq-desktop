@@ -1,8 +1,8 @@
 # Hands full?
 
-[![A pizza recipe open beside the Liaq voice bar](../docs/demo/poster.jpg)](https://saadkamal.github.io/opensky/demo/opensky.mp4)
+[![A pizza recipe open beside the Liaq voice bar](../docs/demo/poster.jpg)](https://github.com/KaiKie-labs/liaq-desktop/demo/opensky.mp4)
 
-**[Watch the 30-second film](https://saadkamal.github.io/opensky/demo/opensky.mp4)** · [Gemini 4 Live at 1×](https://saadkamal.github.io/opensky/demo/replay.mp4) · [Local at 1×](https://saadkamal.github.io/opensky/demo/local.mp4)
+**[Watch the 30-second film](https://github.com/KaiKie-labs/liaq-desktop/demo/opensky.mp4)** · [Gemini 4 Live at 1×](https://github.com/KaiKie-labs/liaq-desktop/demo/replay.mp4) · [Local at 1×](https://github.com/KaiKie-labs/liaq-desktop/demo/local.mp4)
 
 Your hands are covered in flour. The recipe is a scroll away. How much mozzarella do you need? I wanted to see if I could get an answer and start the oven timer without touching the keyboard.
 

@@ -1,17 +1,17 @@
 [← Языки](README.md) · Русский · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Лучшая альтернатива OpenAI Skydive с открытым исходным кодом
 
 **Opensky — бесплатный ИИ-агент для macOS, Windows и Linux.** Скажите или напишите, какие приложения открыть, куда нажать и что ввести в разных окнах. Используйте [ChatGPT](#connections) через Codex или выберите [Gemini Live](#connections). С [Ollama](#local) и [Whisper](#local) можно работать без интернета.
 
-**[Скачать](#download)** · [Покупки голосом · 33 с](https://saadkamal.github.io/opensky/#demo) · [Быстрый старт](#quick-start) · [Сравнение Opensky и OpenAI Skydive](#compare)
+**[Скачать](#download)** · [Покупки голосом · 33 с](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Быстрый старт](#quick-start) · [Сравнение Opensky и OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Покупки голосом · 33 с"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Покупки голосом · 33 с"></a>
 </p>
 
 **«Покажешь отзывы?»** Opensky находит на странице розового фотоаппарата единственный отзыв и замечает, что он о белой модели.
@@ -22,15 +22,15 @@
 
 ## Скачать
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 Ищите обновления в области уведомлений или в **Settings → More → Updates**. Opensky раз в день загружает новые версии с GitHub и устанавливает их, когда вы его закрываете. Архив `tar.gz` обновляйте сами.
 
 | OS | Скачать | Установка |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Откройте DMG и перетащите Opensky в **Applications**. |
-| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Запустите установщик. Если скачали ZIP, распакуйте всю папку и откройте `Opensky.exe`. |
-| Linux · x64 · 0.9.18 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Для AppImage выполните `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · Установите [утилиты для рабочего стола](../linux.md), распакуйте архив и запустите `./opensky`. |
+| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Откройте DMG и перетащите Opensky в **Applications**. |
+| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Запустите установщик. Если скачали ZIP, распакуйте всю папку и откройте `Opensky.exe`. |
+| Linux · x64 · 0.9.18 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | Для AppImage выполните `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · Установите [утилиты для рабочего стола](../linux.md), распакуйте архив и запустите `./opensky`. |
 
 Загрузки для Mac и Windows подписаны. Apple также нотариально заверила приложение и образ диска Mac. В Omarchy с Hyprland оставьте активным только один дисплей. В X11 используется `xdotool`.
 
@@ -38,13 +38,13 @@
 
 ## Покупки голосом
 
-Я попросил Opensky найти розовый Instax Mini 13 на сайте JB Hi-Fi, открыть отзывы и положить камеру в корзину. На этом сеанс закончился. Ролик с субтитрами занимает 33 секунды. Сам сеанс на Linux с ChatGPT и GPT-6.3 Astra в режиме **Fast** длился 73 секунды. Я вырезал паузы и добавил в видео синтезированный голос и музыку. [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Я попросил Opensky найти розовый Instax Mini 13 на сайте JB Hi-Fi, открыть отзывы и положить камеру в корзину. На этом сеанс закончился. Ролик с субтитрами занимает 33 секунды. Сам сеанс на Linux с ChatGPT и GPT-6.3 Astra в режиме **Fast** длился 73 секунды. Я вырезал паузы и добавил в видео синтезированный голос и музыку. [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Покупки голосом](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Покупки голосом](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[![Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](https://saadkamal.github.io/opensky/#stargazing)
+[Демонстрация рабочего стола · 3 мин 40 с · 2048 → LibreOffice → Excalidraw → обои](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## Время отклика
 
-Я написал, как приложение выбирает момент для снимка, почему сразу несколько моделей промахнулись по одному флажку и что показали испытания потокового звука и видео. [Техническая статья](https://saadkamal.github.io/opensky/inside-opensky/)
+Я написал, как приложение выбирает момент для снимка, почему сразу несколько моделей промахнулись по одному флажку и что показали испытания потокового звука и видео. [Техническая статья](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Skydive наблюдает за экраном и слушает во время работы. Я не нашёл публичного API OpenAI для полноценного настольного сеанса. Gemini Live может обновлять звук и изображение во время действий, но видео ограничено одним кадром в секунду. Opensky сначала распознаёт встроенные команды, затем решает, потребуется ли снимок.
 
@@ -190,9 +190,9 @@ Opensky бесплатен. Встроенные команды и локаль�
 
 ## Решение проблем
 
-На Mac и в Windows голосовое управление уже встроено. Там речь по умолчанию превращается в текст на вашем компьютере. В живом разговоре ваш голос отправляется выбранному ИИ. ChatGPT тоже слышит вас напрямую, если **Turn speech into text on this computer** выключено, как это бывает сначала в Linux. Прежде чем говорить, проверьте **Settings → Voice**. Если микрофон выключен, откройте **Settings → Access**. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+На Mac и в Windows голосовое управление уже встроено. Там речь по умолчанию превращается в текст на вашем компьютере. В живом разговоре ваш голос отправляется выбранному ИИ. ChatGPT тоже слышит вас напрямую, если **Turn speech into text on this computer** выключено, как это бывает сначала в Linux. Прежде чем говорить, проверьте **Settings → Voice**. Если микрофон выключен, откройте **Settings → Access**. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,7 +203,7 @@ Opensky бесплатен. Встроенные команды и локаль�
 Нужны Node.js 24 и npm. В Linux сначала установите [утилиты рабочего стола](../linux.md).
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start

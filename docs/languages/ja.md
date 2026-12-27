@@ -1,17 +1,17 @@
 [← 言語一覧](README.md) · 日本語 · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — OpenAI Skydive に代わる最高のオープンソースアプリ
 
 **Opensky は macOS、Windows、Linux で使える無料のデスクトップ AI エージェントです。** 音声やテキストで頼むと、アプリを開いたり、複数のウィンドウをまたいでクリックや文字入力をしたりできます。Codex 経由で [ChatGPT](#connections) を使うことも、[Gemini Live](#connections) を選ぶこともできます。[Ollama](#local) と [Whisper](#local) を組み合わせればオフラインでも動作します。
 
-**[ダウンロード](#download)** · [音声で買い物 · 33 秒](https://saadkamal.github.io/opensky/#demo) · [クイックスタート](#quick-start) · [Opensky と OpenAI Skydive の違い](#compare)
+**[ダウンロード](#download)** · [音声で買い物 · 33 秒](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [クイックスタート](#quick-start) · [Opensky と OpenAI Skydive の違い](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="音声で買い物 · 33 秒"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="音声で買い物 · 33 秒"></a>
 </p>
 
 **「レビューを見せてくれる？」** Opensky はピンクのカメラのページでレビューを1件見つけ、白いモデルについての投稿だと教えてくれます。
@@ -22,15 +22,15 @@
 
 ## ダウンロード
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 更新はトレイまたは **Settings → More → Updates** から確認できます。Opensky は 1 日 1 回 GitHub から新しいバージョンを取得し、終了時にインストールします。`tar.gz` 版は手動で更新してください。
 
 | OS | ダウンロード | インストール |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG を開き、Opensky を **Applications** にドラッグします。 |
-| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | セットアップを実行します。ZIP の場合はフォルダー全体を展開し、`Opensky.exe` を開きます。 |
-| Linux · x64 · 0.9.18 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | AppImage の場合 `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · [デスクトップ用ツール](../linux.md)を導入し、展開したフォルダーで `./opensky` を実行します。 |
+| macOS · Apple Silicon · 0.9.18 | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG を開き、Opensky を **Applications** にドラッグします。 |
+| Windows · x64 · 0.9.18 | [Setup EXE](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | セットアップを実行します。ZIP の場合はフォルダー全体を展開し、`Opensky.exe` を開きます。 |
+| Linux · x64 · 0.9.18 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | AppImage の場合 `chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** · [デスクトップ用ツール](../linux.md)を導入し、展開したフォルダーで `./opensky` を実行します。 |
 
 Mac と Windows の配布物は署名済みです。Mac のアプリとディスクイメージは Apple の公証も済んでいます。X11 では `xdotool` が必要です。Omarchy / Hyprland では、ディスプレイを 1 台だけ有効にしてください。
 
@@ -38,13 +38,13 @@ Mac と Windows の配布物は署名済みです。Mac のアプリとディス
 
 ## 音声で買い物
 
-JB Hi-Fi でピンクの Instax Mini 13 を探し、レビューを開いて、指定したカメラをカートに入れるよう頼みました。操作は購入前に止めています。字幕付きのデモは 33 秒です。Linux で ChatGPT と GPT-6.3 Astra の **Fast** を使った実際の実行は 73 秒で、動画では待ち時間を短縮し、合成音声と音楽を追加しました。[MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+JB Hi-Fi でピンクの Instax Mini 13 を探し、レビューを開いて、指定したカメラをカートに入れるよう頼みました。操作は購入前に止めています。字幕付きのデモは 33 秒です。Linux で ChatGPT と GPT-6.3 Astra の **Fast** を使った実際の実行は 73 秒で、動画では待ち時間を短縮し、合成音声と音楽を追加しました。[MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![音声で買い物](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![音声で買い物](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[![デスクトップのデモ · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 壁紙](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![デスクトップのデモ · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 壁紙](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[デスクトップのデモ · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 壁紙](https://saadkamal.github.io/opensky/#stargazing)
+[デスクトップのデモ · 3 分 40 秒 · 2048 → LibreOffice → Excalidraw → 壁紙](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -141,7 +141,7 @@ npm run opensky -- whisper
 
 ## 応答速度
 
-画面をいつ取得するか、複数のモデルが同じチェックボックスをなぜ外したか、ライブの音声や映像を試して分かったことを記事にまとめました。[技術記事](https://saadkamal.github.io/opensky/inside-opensky/)
+画面をいつ取得するか、複数のモデルが同じチェックボックスをなぜ外したか、ライブの音声や映像を試して分かったことを記事にまとめました。[技術記事](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 元になった Skydive は操作中も画面と音声を追跡します。デスクトップの全機能を利用できる OpenAI の公開 API は見つかりませんでした。Gemini Live では操作中も情報を送れますが、動画は最大 1 fps なので画面の変化が届くまで最大約 1 秒かかります。Opensky は組み込みの指示を先に処理し、必要な場合に画面を取得します。
 
@@ -190,9 +190,9 @@ Opensky は無料で、組み込み指示とローカルモデルに API 料金�
 
 ## うまく動かないとき
 
-Mac と Windows では音声機能が含まれています。標準では、話した内容はお使いのパソコンで文字になります。ライブ会話では、声がその AI に送られます。**Turn speech into text on this computer** がオフのときは ChatGPT も声を直接聞きます。Linux では最初オフです。話す前に **Settings → Voice** を確認してください。マイクがオフの場合は **Settings → Access** を開きます。 [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Mac と Windows では音声機能が含まれています。標準では、話した内容はお使いのパソコンで文字になります。ライブ会話では、声がその AI に送られます。**Turn speech into text on this computer** がオフのときは ChatGPT も声を直接聞きます。Linux では最初オフです。話す前に **Settings → Voice** を確認してください。マイクがオフの場合は **Settings → Access** を開きます。 [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
-[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml)
+[Linux / Omarchy](../linux.md) · [`opensky.lua`](../../packaging/omarchy/opensky.lua) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml)
 
 <a id="build-from-source"></a>
 
@@ -203,7 +203,7 @@ Mac と Windows では音声機能が含まれています。標準では、話�
 Node.js 24 と npm を使います。Linux では先に[デスクトップ用ツール](../linux.md)を入れてください。
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start

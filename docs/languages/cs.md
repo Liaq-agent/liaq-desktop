@@ -1,17 +1,17 @@
 [← Jazyky](README.md) · čeština · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Nejlepší open source alternativa k OpenAI Skydive
 
 **Opensky je bezplatný AI agent pro macOS, Windows a Linux.** Řekněte mu nebo napište, které aplikace má otevřít, kam má kliknout a co má v jednotlivých oknech napsat. Vyberte si [ChatGPT](#connections) přes Codex nebo [Gemini Live](#connections). Pro práci bez internetu použijte [Ollama](#local) a [Whisper](#local).
 
-**[Stažení a instalace](#download)** · [Ukázka · 33 s](https://saadkamal.github.io/opensky/#demo) · [První spuštění](#quick-start) · [Srovnání Opensky a OpenAI Skydive](#compare)
+**[Stažení a instalace](#download)** · [Ukázka · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [První spuštění](#quick-start) · [Srovnání Opensky a OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Ukázka · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Ukázka · 33 s"></a>
 </p>
 
 **„Můžeš mi ukázat recenze?“** Opensky upozorní, že jediná recenze na stránce růžového fotoaparátu se týká bílé varianty.
@@ -22,13 +22,13 @@
 
 ## Stažení a instalace
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Sestavení ze zdrojového kódu](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Sestavení ze zdrojového kódu](#build-from-source)
 
 | Platforma | Stáhnout | Instalace |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Macu otevřete soubor DMG a přetáhněte Opensky do složky **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Ve Windows spusťte `Setup.exe`. Pro přenosný ZIP vytáhněte celý složku a spuštějte `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — V Linuxu nainstalujte potřebné nástroje, rozbalte archiv a spusťte `./opensky`. [Linuxový průvodce](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Macu otevřete soubor DMG a přetáhněte Opensky do složky **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Ve Windows spusťte `Setup.exe`. Pro přenosný ZIP vytáhněte celý složku a spuštějte `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — V Linuxu nainstalujte potřebné nástroje, rozbalte archiv a spusťte `./opensky`. [Linuxový průvodce](../linux.md) |
 
 Aktualizace najdete v oznamovací oblasti nebo v **Settings → More → Updates**. Opensky jednou denně stáhne z GitHubu nové verze a nainstaluje je, když ho ukončíte. Archiv `tar.gz` si aktualizujete sami.
 
@@ -38,13 +38,13 @@ Soubory ke stažení pro macOS a Windows jsou podepsané. Apple ověřil aplikac
 
 ## Ukázka
 
-[![Opensky nakupování hlasem na Linuxu](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky nakupování hlasem na Linuxu](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-V ukázce Opensky našel růžový fotoaparát Instax Mini 13 v obchodě JB Hi-Fi, otevřel recenzi a na požádání přidal fotoaparát do košíku. Záznam vznikl v Linuxu s ChatGPT a GPT-6.3 Astra v režimu Fast. Průběh trval 73 sekund. Ve 33sekundovém videu jsou vystřižené pauzy a přidaný syntetický komentář a hudba. [Přehrát s titulky](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+V ukázce Opensky našel růžový fotoaparát Instax Mini 13 v obchodě JB Hi-Fi, otevřel recenzi a na požádání přidal fotoaparát do košíku. Záznam vznikl v Linuxu s ChatGPT a GPT-6.3 Astra v režimu Fast. Průběh trval 73 sekund. Ve 33sekundovém videu jsou vystřižené pauzy a přidaný syntetický komentář a hudba. [Přehrát s titulky](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Druhá ukázka · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Druhá ukázka · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Druhá ukázka · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](https://saadkamal.github.io/opensky/#stargazing)
+[Druhá ukázka · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Odezva a architektura
 
-Opensky se přímo zabývá rozpoznatelnými místními rozkazy. Pro jiné požadavky zachytí obrazovku, když vybrané připojení potřebuje obraz. V inženýrském článku je vysvětleno rozhodnutí o snímku obrazovky, proč se zdálo, že několik modelů chybí stejnou kontrolní skříňku a jak byly provedeny živé audio a video testy. [Uvnitř Opensky.](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky se přímo zabývá rozpoznatelnými místními rozkazy. Pro jiné požadavky zachytí obrazovku, když vybrané připojení potřebuje obraz. V inženýrském článku je vysvětleno rozhodnutí o snímku obrazovky, proč se zdálo, že několik modelů chybí stejnou kontrolní skříňku a jak byly provedeny živé audio a video testy. [Uvnitř Opensky.](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Na simulované ploše se uprostřed hlasového záznamu změnilo pozadí z modrého na červené. Gemini Live ve všech osmi pokusech odpovědělo „červené“, čtyřikrát u každého modelu. Časy jsou mediány skutečných volání API se syntetickou řečí. Připojení probíhá jednou za relaci. Druhý čas začíná na konci řeči a končí požadavkem na první akci před kliknutím nebo stiskem klávesy.
 
@@ -215,7 +215,7 @@ Aplikace, testy a instalační balíčky byly vytvořeny pomocí [GPT-6.3 Astra]
 Použijte Node.js 24 a npm. Na Linuxu nejdřív nainštalujte nástroje. [Linuxový průvodce](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Vytvořte a zkontrolujte nevybalenou aplikaci pro aktuální operační systém. |
 | `npm run dist` | Vytvořte instalatory a archivy pro cílový systém. |
 
-Při hlášení chyby zahrněte svůj operační systém, vstup, který jste vyzkoušeli a co se stalo. V příspěvkovém průvodci se vysvětlují stůlové ovladače, rozpoznávání příkazů, modelové sezení a kontroly propuštění. [Zprávy o problému](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Příspěvkový průvodce](../../CONTRIBUTING.md)
+Při hlášení chyby zahrněte svůj operační systém, vstup, který jste vyzkoušeli a co se stalo. V příspěvkovém průvodci se vysvětlují stůlové ovladače, rozpoznávání příkazů, modelové sezení a kontroly propuštění. [Zprávy o problému](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Příspěvkový průvodce](../../CONTRIBUTING.md)
 
 ## Licence
 

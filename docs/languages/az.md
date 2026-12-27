@@ -1,17 +1,17 @@
 [← Dillər](README.md) · Azərbaycanca · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — OpenAI Skydive üçün ən yaxşı açıq mənbəli alternativ
 
 **Opensky macOS, Windows və Linux üçün pulsuz süni intellekt köməkçisidir.** Səsli və ya yazılı əmrlə tətbiqləri açdırın, müxtəlif pəncərələrdə klikləyin və mətn daxil edin. Codex vasitəsilə [ChatGPT](#connections)-dən və ya [Gemini Live](#connections)-dan istifadə edin. İnternetsiz işləmək üçün [Ollama](#local) və [Whisper](#local)-i seçin.
 
-**[Yükləmə](#download)** · [Səslə alış-veriş · 33 s](https://saadkamal.github.io/opensky/#demo) · [İlk quraşdırma](#quick-start) · [Opensky və OpenAI Skydive müqayisəsi](#compare)
+**[Yükləmə](#download)** · [Səslə alış-veriş · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [İlk quraşdırma](#quick-start) · [Opensky və OpenAI Skydive müqayisəsi](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Səslə alış-veriş · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Səslə alış-veriş · 33 s"></a>
 </p>
 
 **“Rəyləri göstərə bilərsən?”** Opensky çəhrayı kameranın səhifəsindəki yeganə rəyin ağ modelə aid olduğunu göstərir.
@@ -22,13 +22,13 @@
 
 ## Yükləmə
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Əməliyyat sistemi | Yükləmə | Quraşdırma |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG-ni açın və Opensky-ni **Applications** qovluğuna sürükləyin. |
-| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | `Setup.exe` faylını başladın. ZIP üçün bütün qovluğu çıxarın və `Opensky.exe` faylını açın. |
-| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | [Masaüstü alətlərini](../linux.md) quraşdırın, arxivi çıxarın və `./opensky` əmrini icra edin. AppImage-i işə salmaq üçün (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 0.9.18 | [**DMG**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | DMG-ni açın və Opensky-ni **Applications** qovluğuna sürükləyin. |
+| Windows · x64 · 0.9.18 | [**EXE**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | `Setup.exe` faylını başladın. ZIP üçün bütün qovluğu çıxarın və `Opensky.exe` faylını açın. |
+| Linux · x64 · 0.9.18 | [**AppImage**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [**tar.gz**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | [Masaüstü alətlərini](../linux.md) quraşdırın, arxivi çıxarın və `./opensky` əmrini icra edin. AppImage-i işə salmaq üçün (`chmod +x Opensky-0.9.18-linux-x64.AppImage && ./Opensky-0.9.18-linux-x64.AppImage`). |
 
 Mac və Windows paketləri imzalanıb. Apple Mac tətbiqini və disk təsvirini notarial qaydada təsdiqləyib. X11 üçün `xdotool` lazımdır. Omarchy-də paneli üzən pəncərə kimi açmaq və qısayollar təyin etmək üçün Hyprland təlimatına baxın. Hyprland-da yalnız bir ekranı aktiv saxlayın.
 
@@ -77,13 +77,13 @@ Aktiv paylaşımı bağlamaq üçün paneldə və ya sistem sahəsində **Stop**
 
 Nümayişdə Opensky JB Hi-Fi-də çəhrayı Instax Mini 13 tapır, rəyləri açır və kamera istək üzrə səbətə əlavə olunur. Linux-da GPT-6.3 Astra və **Fast** rejimi ilə sınaq 73 saniyə çəkib. Videoda fasilələr qısaldılıb, səsləndirmə və musiqi əlavə edilib.
 
-[![Səslə alış-veriş · 33 s](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Səslə alış-veriş · 33 s](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-[**Səslə alış-veriş · 33 s**](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+[**Səslə alış-veriş · 33 s**](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![3:40 · 2048 → LibreOffice → Excalidraw → yeni iş masası fonu](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![3:40 · 2048 → LibreOffice → Excalidraw → yeni iş masası fonu](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[**3:40 · 2048 → LibreOffice → Excalidraw → yeni iş masası fonu**](https://saadkamal.github.io/opensky/#stargazing)
+[**3:40 · 2048 → LibreOffice → Excalidraw → yeni iş masası fonu**](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 ### Opensky pəncərələri
 
@@ -175,7 +175,7 @@ Sınaq masaüstündə səs yazısının ortasında fon göydən qırmızıya də
 | Qwen3-VL 4B · Ollama | 2.33 s | 7/7 |
 | Qwen3-VL 8B · Ollama | 4.94 s | 7/7 |
 
-[Opensky](https://saadkamal.github.io/opensky/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
+[Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/) · [Gemini Live](../latency.md) · [Whisper](../benchmarks/whisper.md) · [CSV / JSON](../benchmarks/)
 
 <a id="costs"></a>
 
@@ -196,7 +196,7 @@ Opensky pulsuzdur, yerli model və əmrlərdə API xərci yoxdur. ChatGPT Codex 
 
 ## Nasazlıqlar
 
-Səs Mac və Windows-a daxildir. Orada danışığınız standart olaraq kompüterinizdə mətnə çevrilir. Canlı söhbətdə səsiniz həmin süni intellektə gedir. **Turn speech into text on this computer** söndürülübsə, ChatGPT də sizi birbaşa eşidir. Linux-da əvvəlcə belədir. Danışmazdan əvvəl **Settings → Voice** bölməsinə baxın. Mikrofon söndürülübsə, **Settings → Access** açın. [GitHub Issues](https://github.com/saadkamal/opensky/issues)
+Səs Mac və Windows-a daxildir. Orada danışığınız standart olaraq kompüterinizdə mətnə çevrilir. Canlı söhbətdə səsiniz həmin süni intellektə gedir. **Turn speech into text on this computer** söndürülübsə, ChatGPT də sizi birbaşa eşidir. Linux-da əvvəlcə belədir. Danışmazdan əvvəl **Settings → Voice** bölməsinə baxın. Mikrofon söndürülübsə, **Settings → Access** açın. [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues)
 
 <a id="build-from-source"></a>
 
@@ -207,7 +207,7 @@ Tətbiq, testlər və paketlər Codex-də [GPT-6.3 Astra](https://developers.ope
 Node.js 24 və npm lazımdır. Linux-da əvvəlcə [masaüstü alətlərini](../linux.md) quraşdırın.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -217,6 +217,6 @@ Format və oflayn test üçün `npm run check`, qrafik sınaq üçün `npm run s
 
 ## Töhfə və lisenziya
 
-[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
+[CONTRIBUTING.md](../../CONTRIBUTING.md) · [`app/commands.js`](../../app/commands.js) · [`app/main.js`](../../app/main.js) · [GitHub Issues](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [MIT](../../LICENSE) · [Demo](../../demo/README.md#credits)
 
 Opensky müstəqil MIT layihəsidir. İstifadə edə, dəyişdirə və öz nüsxənizi yarada bilərsiniz. Opensky hesabı və ya özəl server tələb olunmur. Üçüncü tərəf modelləri və xidmətləri ayrıca şərtlərə tabedir. Müəllif hüquqları 2026 Saad Kamal və Opensky iştirakçılarına məxsusdur.

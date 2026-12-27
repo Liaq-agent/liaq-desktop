@@ -1,17 +1,17 @@
 [← Języki](README.md) · polski · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Najlepsza otwartoźródłowa alternatywa dla OpenAI Skydive
 
 **Opensky to bezpłatny agent AI dla systemów macOS, Windows i Linux.** Powiedz lub napisz, które aplikacje ma otworzyć, gdzie kliknąć i co wpisać w poszczególnych oknach. Używaj [ChatGPT](#connections) przez Codex albo wybierz [Gemini Live](#connections). Z [Ollama](#local) i [Whisper](#local) możesz pracować bez internetu.
 
-**[Pobieranie i instalacja](#download)** · [Demonstracja · 33 s](https://saadkamal.github.io/opensky/#demo) · [Pierwsze uruchomienie](#quick-start) · [Porównanie Opensky i OpenAI Skydive](#compare)
+**[Pobieranie i instalacja](#download)** · [Demonstracja · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Pierwsze uruchomienie](#quick-start) · [Porównanie Opensky i OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstracja · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstracja · 33 s"></a>
 </p>
 
 **„Pokażesz mi opinie?”** Opensky znajduje jedną opinię na stronie różowego aparatu i zauważa, że dotyczy ona białego modelu.
@@ -22,13 +22,13 @@
 
 ## Pobieranie i instalacja
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Kompilacja z kodu źródłowego](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Kompilacja z kodu źródłowego](#build-from-source)
 
 | Platforma | Pobierz | Instalacja |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Macu otwórz plik DMG i przeciągnij Opensky do folderu **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | W Windows uruchom `Setup.exe`. Dla przenośnego ZIP, wyciągnij cały folder i uruchomić `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — W Linuksie zainstaluj potrzebne narzędzia, rozpakuj archiwum i uruchom `./opensky`. [Przewodnik Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Na Macu otwórz plik DMG i przeciągnij Opensky do folderu **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | W Windows uruchom `Setup.exe`. Dla przenośnego ZIP, wyciągnij cały folder i uruchomić `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — W Linuksie zainstaluj potrzebne narzędzia, rozpakuj archiwum i uruchom `./opensky`. [Przewodnik Linux](../linux.md) |
 
 Aktualizacji szukaj w zasobniku systemowym lub w **Settings → More → Updates**. Opensky raz dziennie pobiera nowe wersje z GitHuba i instaluje je, gdy go zamkniesz. Archiwum `tar.gz` aktualizujesz samodzielnie.
 
@@ -38,13 +38,13 @@ Pliki do pobrania dla macOS i Windows są podpisane cyfrowo. Apple zweryfikował
 
 ## Demonstracja
 
-[![Opensky zakupy głosowe na Linuxie](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky zakupy głosowe na Linuxie](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-W demonstracji Opensky znajduje różowy aparat Instax Mini 13 w sklepie JB Hi-Fi, otwiera recenzję i na polecenie dodaje aparat do koszyka. Nagranie powstało na Linuksie z ChatGPT i GPT-6.3 Astra w trybie Fast. Wykonanie zajęło 73 sekundy. W 33-sekundowym filmie usunięto przerwy oraz dodano syntetyczny głos i muzykę. [Obejrzyj z napisami](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+W demonstracji Opensky znajduje różowy aparat Instax Mini 13 w sklepie JB Hi-Fi, otwiera recenzję i na polecenie dodaje aparat do koszyka. Nagranie powstało na Linuksie z ChatGPT i GPT-6.3 Astra w trybie Fast. Wykonanie zajęło 73 sekundy. W 33-sekundowym filmie usunięto przerwy oraz dodano syntetyczny głos i muzykę. [Obejrzyj z napisami](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Druga demonstracja · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Druga demonstracja · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Druga demonstracja · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](https://saadkamal.github.io/opensky/#stargazing)
+[Druga demonstracja · 3:40 · 2048 → LibreOffice → Excalidraw → tapeta](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -158,7 +158,7 @@ npm run opensky -- whisper
 
 ## Opóźnienia i architektura
 
-Opensky bezpośrednio obsługuje lokalne polecenia. W przypadku innych żądań gra ekran, gdy wybrane połączenie potrzebuje obrazu. Artykuł inżynieryjny wyjaśnia decyzję o zdjęciu ekranu, dlaczego kilka modeli wydawało się przegapić tę samą skrzynkę sprawdzania oraz jak przeprowadzono testy audio i wideo na żywo. [Wewnątrz Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky bezpośrednio obsługuje lokalne polecenia. W przypadku innych żądań gra ekran, gdy wybrane połączenie potrzebuje obrazu. Artykuł inżynieryjny wyjaśnia decyzję o zdjęciu ekranu, dlaczego kilka modeli wydawało się przegapić tę samą skrzynkę sprawdzania oraz jak przeprowadzono testy audio i wideo na żywo. [Wewnątrz Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Na symulowanym pulpicie tło zmieniło się z niebieskiego na czerwone w połowie nagrania. Gemini Live w każdej z ośmiu prób odpowiedział „czerwony”, po cztery próby na model. Tabela pokazuje mediany rzeczywistych wywołań API z mową syntetyczną. Połączenie jest nawiązywane raz na sesję. Drugi pomiar trwa od zakończenia mowy do pierwszego żądania akcji przed kliknięciem lub naciśnięciem klawisza.
 
@@ -217,7 +217,7 @@ Aplikacja, testy i pakiety powstały dzięki [GPT-6.3 Astra](https://developers.
 Użyj Node.js 24 i npm. Na Linuxie, najpierw zainstaluj narzędzia do pracy. [Przewodnik Linux](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -232,7 +232,7 @@ npm start
 | `npm run pack` | Stwórz i sprawdź aplikację dla obecnego systemu operacyjnego. |
 | `npm run dist` | Zbuduj instalatory i archiwa dla systemu docelowego. |
 
-Kiedy zgłaszasz błąd, włącz swój system operacyjny, dane wejściowe, które próbowałeś i co się stało. Przewodnik wyjaśnia sterowniki desktopowe, rozpoznawanie poleceń, sesje modelowe i kontrole uwalniania. [Zgłaszaj problem](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Przewodnik przyczyniający się](../../CONTRIBUTING.md)
+Kiedy zgłaszasz błąd, włącz swój system operacyjny, dane wejściowe, które próbowałeś i co się stało. Przewodnik wyjaśnia sterowniki desktopowe, rozpoznawanie poleceń, sesje modelowe i kontrole uwalniania. [Zgłaszaj problem](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Przewodnik przyczyniający się](../../CONTRIBUTING.md)
 
 ## Licencja
 

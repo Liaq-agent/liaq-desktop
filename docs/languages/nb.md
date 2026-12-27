@@ -1,17 +1,17 @@
 [← Språk](README.md) · norsk bokmål · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Det beste alternativet til OpenAI Skydive med åpen kildekode
 
 **Opensky er en gratis KI-agent for macOS, Windows og Linux.** Be den med stemmen eller skriftlig om å åpne apper, klikke og skrive i forskjellige vinduer. Bruk [ChatGPT](#connections) via Codex eller velg [Gemini Live](#connections). Med [Ollama](#local) og [Whisper](#local) kan du jobbe uten nett.
 
-**[Nedlasting og installasjon](#download)** · [Demonstrasjon · 33 s](https://saadkamal.github.io/opensky/#demo) · [Første oppstart](#quick-start) · [Sammenligning av Opensky og OpenAI Skydive](#compare)
+**[Nedlasting og installasjon](#download)** · [Demonstrasjon · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Første oppstart](#quick-start) · [Sammenligning av Opensky og OpenAI Skydive](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstrasjon · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Demonstrasjon · 33 s"></a>
 </p>
 
 **«Kan du vise meg anmeldelsene?»** Opensky finner én anmeldelse på siden for det rosa kameraet og påpeker at den gjelder den hvite modellen.
@@ -22,13 +22,13 @@
 
 ## Nedlasting og installasjon
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Bygg fra kildekoden](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Bygg fra kildekoden](#build-from-source)
 
 | Platformen | Last ned | Installering |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Åpne DMG-filen på Mac og dra Opensky til **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Kjør `Setup.exe` på Windows. For den bærbare ZIP, trekke ut hele mappen og starte `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — På Linux må du installere verktøyene, pakke ut arkivet og kjøre `./opensky`. [Linux-guide](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Åpne DMG-filen på Mac og dra Opensky til **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Kjør `Setup.exe` på Windows. For den bærbare ZIP, trekke ut hele mappen og starte `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — På Linux må du installere verktøyene, pakke ut arkivet og kjøre `./opensky`. [Linux-guide](../linux.md) |
 
 Finn oppdateringer i systemstatusfeltet eller under **Settings → More → Updates**. Opensky henter nye versjoner fra GitHub én gang om dagen og installerer dem når du avslutter. Du oppdaterer `tar.gz`-arkivet selv.
 
@@ -38,13 +38,13 @@ Nedlastingene for macOS og Windows er digitalt signert. Apple har notarisert bå
 
 ## Demonstrasjon
 
-[![Opensky shopping av røst på Linux](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky shopping av røst på Linux](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-I demonstrasjonen finner Opensky et rosa Instax Mini 13 hos JB Hi-Fi, åpner en anmeldelse og legger kameraet i handlekurven når det blir bedt om det. Opptaket ble gjort på Linux med ChatGPT og GPT-6.3 Astra i Fast-modus. Kjøringen tok 73 sekunder. Klippet på 33 sekunder har klippet bort pauser og fått syntetisk fortellerstemme og musikk. [Se med undertekster](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+I demonstrasjonen finner Opensky et rosa Instax Mini 13 hos JB Hi-Fi, åpner en anmeldelse og legger kameraet i handlekurven når det blir bedt om det. Opptaket ble gjort på Linux med ChatGPT og GPT-6.3 Astra i Fast-modus. Kjøringen tok 73 sekunder. Klippet på 33 sekunder har klippet bort pauser og fått syntetisk fortellerstemme og musikk. [Se med undertekster](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Andre demonstrasjon · 3:40 · 2048 → LibreOffice → Excalidraw → skrivebordsbakgrunn](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Andre demonstrasjon · 3:40 · 2048 → LibreOffice → Excalidraw → skrivebordsbakgrunn](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Andre demonstrasjon · 3:40 · 2048 → LibreOffice → Excalidraw → skrivebordsbakgrunn](https://saadkamal.github.io/opensky/#stargazing)
+[Andre demonstrasjon · 3:40 · 2048 → LibreOffice → Excalidraw → skrivebordsbakgrunn](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Forsinkelse og arkitektur
 
-Opensky håndterer anerkjente lokale kommandoer direkte. For andre forespørsler tar den skjermen når den valgte tilkoblingen trenger et bilde. Ingeniørartikkelen forklarer skjermbildsbeslutningen, hvorfor flere modeller syntes å gå glipp av den samme sjekkboksen og hvordan live lyd- og video tester ble kjørt. [Innenfor Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky håndterer anerkjente lokale kommandoer direkte. For andre forespørsler tar den skjermen når den valgte tilkoblingen trenger et bilde. Ingeniørartikkelen forklarer skjermbildsbeslutningen, hvorfor flere modeller syntes å gå glipp av den samme sjekkboksen og hvordan live lyd- og video tester ble kjørt. [Innenfor Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 På et simulert skrivebord skiftet bakgrunnen fra blå til rød midt i taleklippet. Gemini Live svarte rødt i alle åtte forsøkene, fire per modell. Tallene er medianer fra ekte API-kall med syntetisk tale. Tilkoblingen gjøres én gang per økt. Den andre tiden går fra slutten av talen til første handlingsforespørsel, før klikk eller tastetrykk.
 
@@ -215,7 +215,7 @@ Appen, testene og pakkene ble laget med [GPT-6.3 Astra](https://developers.opena
 Bruk Node.js 24 og npm. På Linux, installere skrivebordet verktøy først. [Linux-guide](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Bygg og inspiserer en upakket app for det nåværende operativsystemet. |
 | `npm run dist` | Bygg installerere og arkiver for målsystemet. |
 
-Når du rapporterer en feil, inkluder operativsystemet ditt, inngangen du prøvde og hva som skjedde. Den bidragende guiden forklarer skrivebordsdrivere, kommando gjenkjenning, modell sesjoner og frigjøring kontroller. [Rapportere et problem](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Bidrager guide](../../CONTRIBUTING.md)
+Når du rapporterer en feil, inkluder operativsystemet ditt, inngangen du prøvde og hva som skjedde. Den bidragende guiden forklarer skrivebordsdrivere, kommando gjenkjenning, modell sesjoner og frigjøring kontroller. [Rapportere et problem](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Bidrager guide](../../CONTRIBUTING.md)
 
 ## Lisens
 

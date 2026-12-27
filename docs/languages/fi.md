@@ -1,17 +1,17 @@
 [← Kielet](README.md) · suomi · [English](../../README.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="../social.png" width="600" alt="Opensky"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/"><img src="../social.png" width="600" alt="Opensky"></a>
 </p>
 
 # Opensky — Paras avoimen lähdekoodin vaihtoehto OpenAI Skydive -sovellukselle
 
 **Opensky on maksuton tekoälyagentti macOS:lle, Windowsille ja Linuxille.** Pyydä sitä puhumalla tai kirjoittamalla avaamaan sovelluksia, napsauttamaan painikkeita ja syöttämään tekstiä eri ikkunoihin. Käytä [ChatGPT](#connections):tä Codexin kautta tai valitse [Gemini Live](#connections). [Ollama](#local)n ja [Whisper](#local)in avulla voit työskennellä ilman verkkoyhteyttä.
 
-**[Lataus ja asennus](#download)** · [Esittely · 33 s](https://saadkamal.github.io/opensky/#demo) · [Ensimmäinen käynnistys](#quick-start) · [Openskyn ja OpenAI Skydiven vertailu](#compare)
+**[Lataus ja asennus](#download)** · [Esittely · 33 s](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [Ensimmäinen käynnistys](#quick-start) · [Openskyn ja OpenAI Skydiven vertailu](#compare)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="../demo/opensky.gif" width="640" alt="Esittely · 33 s"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/#demo"><img src="../demo/opensky.gif" width="640" alt="Esittely · 33 s"></a>
 </p>
 
 **”Voitko näyttää arvostelut?”** Opensky löytää vaaleanpunaisen kameran sivulta yhden arvostelun ja huomaa, että se koskee valkoista mallia.
@@ -22,13 +22,13 @@
 
 ## Lataus ja asennus
 
-[Opensky 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Kääntäminen lähdekoodista](#build-from-source)
+[Opensky 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Kääntäminen lähdekoodista](#build-from-source)
 
 | Alusto | Lasketaan | Asennus |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Avaa Macissa DMG-tiedosto ja vedä Opensky kansioon **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Suorita Windowsissa `Setup.exe`. Lähetettävän ZIP:n osalta otetaan koko kansion ja käynnistetään `Opensky.exe`. |
-| Linux · x64 | [AppImage](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Asenna Linuxissa tarvittavat työkalut, pura paketti ja suorita `./opensky`. [Linux-ohje](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip) | Avaa Macissa DMG-tiedosto ja vedä Opensky kansioon **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Suorita Windowsissa `Setup.exe`. Lähetettävän ZIP:n osalta otetaan koko kansion ja käynnistetään `Opensky.exe`. |
+| Linux · x64 | [AppImage](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz) | **AppImage** — `chmod +x Opensky-0.9.18-linux-x64.AppImage` → `./Opensky-0.9.18-linux-x64.AppImage`. **tar.gz** — Asenna Linuxissa tarvittavat työkalut, pura paketti ja suorita `./opensky`. [Linux-ohje](../linux.md) |
 
 Etsi päivityksiä ilmaisinalueelta tai kohdasta **Settings → More → Updates**. Opensky hakee uudet versiot GitHubista kerran päivässä ja asentaa ne, kun suljet sen. Päivitä `tar.gz` itse.
 
@@ -38,13 +38,13 @@ macOS- ja Windows-lataukset on allekirjoitettu. Apple on vahvistanut Mac-sovellu
 
 ## Esittely
 
-[![Opensky ostaa äänen kautta Linuxissa](../demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Opensky ostaa äänen kautta Linuxissa](../demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#demo)
 
-Esittelyssä Opensky löytää JB Hi-Fi -kaupasta vaaleanpunaisen Instax Mini 13 -kameran, avaa arvostelun ja lisää kameran pyydettäessä ostoskoriin. Tallenne tehtiin Linuxissa ChatGPT:llä ja GPT-6.3 Astran Fast-tilalla. Suoritus kesti 73 sekuntia. 33 sekunnin videosta on poistettu taukoja ja siihen on lisätty synteettinen kertojaääni ja musiikkia. [Katso tekstitettynä](https://saadkamal.github.io/opensky/#demo) · [MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4)
+Esittelyssä Opensky löytää JB Hi-Fi -kaupasta vaaleanpunaisen Instax Mini 13 -kameran, avaa arvostelun ja lisää kameran pyydettäessä ostoskoriin. Tallenne tehtiin Linuxissa ChatGPT:llä ja GPT-6.3 Astran Fast-tilalla. Suoritus kesti 73 sekuntia. 33 sekunnin videosta on poistettu taukoja ja siihen on lisätty synteettinen kertojaääni ja musiikkia. [Katso tekstitettynä](https://github.com/KaiKie-labs/liaq-desktop/#demo) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/demo/shopping.mp4)
 
-[![Toinen esittely · 3:40 · 2048 → LibreOffice → Excalidraw → taustakuva](../demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Toinen esittely · 3:40 · 2048 → LibreOffice → Excalidraw → taustakuva](../demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
-[Toinen esittely · 3:40 · 2048 → LibreOffice → Excalidraw → taustakuva](https://saadkamal.github.io/opensky/#stargazing)
+[Toinen esittely · 3:40 · 2048 → LibreOffice → Excalidraw → taustakuva](https://github.com/KaiKie-labs/liaq-desktop/#stargazing)
 
 <a id="quick-start"></a>
 
@@ -156,7 +156,7 @@ npm run opensky -- whisper
 
 ## Viive ja arkkitehtuuri
 
-Opensky käsittelee paikallisia käskyjä suoraan. Muissa pyyntöissä se kuvaa näyttöä, kun valittu yhteys tarvitsee kuvan. Tekniikan artikkelissa selitetään näytösvalintapäätöstä, miksi useat mallit näyttivät unohtaneen saman tarkistuslaatikon ja miten live-audio- ja videotestit suoritettiin. [Sisällä Opensky](https://saadkamal.github.io/opensky/inside-opensky/)
+Opensky käsittelee paikallisia käskyjä suoraan. Muissa pyyntöissä se kuvaa näyttöä, kun valittu yhteys tarvitsee kuvan. Tekniikan artikkelissa selitetään näytösvalintapäätöstä, miksi useat mallit näyttivät unohtaneen saman tarkistuslaatikon ja miten live-audio- ja videotestit suoritettiin. [Sisällä Opensky](https://github.com/KaiKie-labs/liaq-desktop/inside-opensky/)
 
 Simuloidun työpöydän tausta vaihtui sinisestä punaiseksi kesken äänitteen. Gemini Live vastasi kaikissa kahdeksassa kokeessa punainen, neljä kertaa mallia kohti. Taulukossa ovat oikeiden API-kutsujen mediaanit synteettistä puhetta käyttäen. Yhteys avataan kerran istunnossa. Toinen aika alkaa puheen päättyessä ja päättyy ensimmäiseen toimintopyyntöön ennen napsautusta tai näppäinpainallusta.
 
@@ -215,7 +215,7 @@ Sovellus, testit ja paketit tehtiin Codexissa [GPT-6.3 Astra](https://developers
 Käytä Node.js 24 ja npm. Linuxissa asennetaan ensin työpöytävälineet. [Linux-ohje](../linux.md)
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 npm ci
 npm start
@@ -230,7 +230,7 @@ npm start
 | `npm run pack` | Rakenna ja tarkista pakattu sovellus nykyiseen käyttöjärjestelmään. |
 | `npm run dist` | Rakenna asentajat ja arkistoja kohdejärjestelmälle. |
 
-Ilmoittaessasi virheen, sisälly operaatiosysteemisi, yritetty sisällö ja mitä tapahtui. Toimittajan oppaan sisältyvä ohje selittää työpöytäpotilaita, käskyn tunnistamista, mallien istuntoja ja vapautuskontrolloja. [Ilmoittakaa ongelma](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) · [Toimittajan ohje](../../CONTRIBUTING.md)
+Ilmoittaessasi virheen, sisälly operaatiosysteemisi, yritetty sisällö ja mitä tapahtui. Toimittajan oppaan sisältyvä ohje selittää työpöytäpotilaita, käskyn tunnistamista, mallien istuntoja ja vapautuskontrolloja. [Ilmoittakaa ongelma](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) · [Toimittajan ohje](../../CONTRIBUTING.md)
 
 ## Lisenssi
 

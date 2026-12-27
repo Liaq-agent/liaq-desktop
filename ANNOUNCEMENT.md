@@ -68,4 +68,4 @@ Saad
 
 ---
 
-Want to reply? [Join the discussion](https://github.com/saadkamal/opensky/discussions/296).
+Want to reply? [Join the discussion](https://github.com/KaiKie-labs/liaq-desktop/discussions/296).

@@ -1,39 +1,39 @@
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/"><img src="docs/social.png" width="600" alt="Liaq — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI."></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop"><img src="assets/icon.svg" width="600" alt="Liaq — Your computer, by voice. Open source. Use your ChatGPT plan, your own key or local AI."></a>
 </p>
 
 # The best open-source alternative to OpenAI Skydive
 
 **Liaq is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Sign in with ChatGPT, use your own API key, or [keep everything on your computer](docs/local.md). Voice works as soon as you install it on Mac and Windows.
 
-**[Download Liaq](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)
+**[Download Liaq](#download)** · [33-second demo](#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)
 
 **📣 [Thank you, and where I want to take Liaq](ANNOUNCEMENT.md).** A note from Saad to everyone who’s using Liaq or helping to build it.
 
-[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Product guide](PRODUCT.md) · [Every screen](design/SCREENS.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)
+[Community discussions](https://github.com/KaiKie-labs/liaq-desktop/discussions) · [Roadmap and where to help](ROADMAP.md) · [Product guide](PRODUCT.md) · [Every screen](design/SCREENS.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)
 
 <p align="center">
-  <a href="https://saadkamal.github.io/opensky/#demo"><img src="docs/demo/opensky.gif" width="640" alt="Asked to pull up reviews for a pink camera, Liaq opens the review and spots that it covers the white version."></a>
+  <a href="#demo"><img src="docs/demo/opensky.gif" width="640" alt="Asked to pull up reviews for a pink camera, Liaq opens the review and spots that it covers the white version."></a>
 </p>
 
 **“Can you pull up the reviews?”** I was shopping for a pink camera. Liaq found the only review and pointed out that it was for the white version. [How I recorded it](#shopping-by-voice).
 
 <p align="center">
-  <a href="https://github.com/saadkamal/opensky/actions/workflows/ci.yml"><img alt="Build and test" src="https://github.com/saadkamal/opensky/actions/workflows/ci.yml/badge.svg"></a>
-  <a href="https://github.com/saadkamal/opensky/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/saadkamal/opensky?color=2768ed&amp;label=download"></a>
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1767d6"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/actions/workflows/ci.yml"><img alt="Build and test" src="https://github.com/KaiKie-labs/liaq-desktop/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="https://github.com/KaiKie-labs/liaq-desktop/releases"><img alt="GitHub release" src="https://img.shields.io/github/v/release/KaiKie-labs/liaq-desktop?color=0053fd&amp;label=download"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-0053fd"></a>
   <a href="docs/linux.md"><img alt="Omarchy setup" src="https://img.shields.io/badge/Omarchy-Hyprland-165d74"></a>
 </p>
 
 ## Download
 
-[Liaq 0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18) · [SHA-256 checksums](https://github.com/saadkamal/opensky/releases/download/v0.9.18/SHA256SUMS) · [Build from source](#build-from-source)
+[Liaq 0.9.18](https://github.com/KaiKie-labs/liaq-desktop/releases/tag/v0.9.18) · [SHA-256 checksums](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/SHA256SUMS) · [Build from source](#build-from-source)
 
-| Desktop               | Download                                                                                                                                                                                                                           | First launch                                                                                                             |
-| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-mac-arm64.zip)       | Open the DMG and drag Liaq to Applications.                                                                              |
-| Windows · x64         | [**Windows installer (.exe)**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `Liaq.exe`.                                                    |
-| Linux · x64           | [**AppImage**](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/saadkamal/opensky/releases/download/v0.9.18/Opensky-0.9.18-linux-x64.tar.gz)        | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./opensky`. |
+| Desktop               | Download                                                                                                                                                                                                                                   | First launch                                                                                                             |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------ |
+| macOS · Apple Silicon | [**Mac installer (.dmg)**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-mac-arm64.dmg) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-mac-arm64.zip)       | Open the DMG and drag Liaq to Applications.                                                                              |
+| Windows · x64         | [**Windows installer (.exe)**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-win-x64-Setup.exe) · [ZIP](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-win-x64.zip) | Run Setup. For the ZIP, extract the whole folder and open `Liaq.exe`.                                                    |
+| Linux · x64           | [**AppImage**](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-linux-x64.AppImage) · [tar.gz](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/Liaq-0.9.18-linux-x64.tar.gz)        | Install the [desktop tools](docs/linux.md) and make the AppImage executable. For tar.gz, extract it and run `./opensky`. |
 
 **The Mac and Windows downloads are signed.** Apple also notarized the Mac app and disk image.
 
@@ -128,7 +128,7 @@ For Chinese, an explicit script (`zh-Hans` or `zh-Hant`) takes priority. Otherwi
 
 [Read Liaq’s README in 74 languages](docs/languages/README.md). Each guide covers installation, permissions, choosing a model, local voice control, latency, costs and troubleshooting. I kept the setting names in English so you can find them in the app.
 
-Does a sentence sound awkward in your language? [Suggest a correction in a comment](https://github.com/saadkamal/opensky/discussions/176). You can reply in your own language.
+Does a sentence sound awkward in your language? [Suggest a correction in a comment](https://github.com/KaiKie-labs/liaq-desktop/discussions/176). You can reply in your own language.
 
 Open **Settings → Voice → Language**. Leave it on **Automatic** to switch languages, or pick one for short voice commands and replies.
 
@@ -147,15 +147,15 @@ Both apps let you control your desktop by voice or text. With Liaq, you choose t
 
 Skydive availability varies by region. See [OpenAI’s access guide](https://learn.chatgpt.com/docs/features/skydive) and [launch announcement](https://openai.com/index/meet-skydive/) for the December 2026 details.
 
-[Tokenstrom’s comparison of open-source Skydive alternatives](https://tokenstrom.com/posts/skydive-for-free-the-open-source-clones-compared-and-where-local-hits/) recommends Liaq for Windows and Linux. You can [check the latency measurements](#how-fast-is-it) and [inspect the test setup](https://saadkamal.github.io/opensky/inside-opensky/).
+[Tokenstrom’s comparison of open-source Skydive alternatives](https://tokenstrom.com/posts/skydive-for-free-the-open-source-clones-compared-and-where-local-hits/) recommends Liaq for Windows and Linux. You can [check the latency measurements](#how-fast-is-it) and [inspect the test setup](https://github.com/KaiKie-labs/liaq-desktop/tree/main/docs/inside-opensky).
 
 ## Shopping by voice
 
 I asked Liaq to open Chrome, find a pink Instax Mini 13 at JB Hi-Fi and check the review. Then I asked it to add the camera to my cart and show me the result. I stopped before checkout.
 
-[![Watch the 33-second Liaq demo of shopping by voice on Linux](docs/demo/shopping-preview.jpg)](https://saadkamal.github.io/opensky/#demo)
+[![Watch the 33-second Liaq demo of shopping by voice on Linux](docs/demo/shopping-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop#demo)
 
-[**Watch with captions · 33 seconds**](https://saadkamal.github.io/opensky/#demo) · [Download the MP4](https://saadkamal.github.io/opensky/demo/shopping.mp4) · [Latency tests](#how-fast-is-it)
+[**Watch with captions · 33 seconds**](https://github.com/KaiKie-labs/liaq-desktop#demo) · [Download the MP4](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/shopping.mp4) · [Latency tests](#how-fast-is-it)
 
 I recorded this on Linux with ChatGPT and GPT-6.3 Astra in Fast mode. The run took 73 seconds. I trimmed the pauses and added a generated voiceover and music.
 
@@ -163,9 +163,9 @@ I recorded this on Linux with ChatGPT and GPT-6.3 Astra in Fast mode. The run to
 
 **“Hey Liaq, can you open Chrome?”** I play a few moves, hand over the game, then ask Liaq to put a screenshot of the board beside a poem in LibreOffice. We plan a night of stargazing in Excalidraw and pick a new desktop background from the Webb gallery.
 
-[![Play the 3 minute 40 second Liaq desktop demo on Linux](docs/demo/stargazing-preview.jpg)](https://saadkamal.github.io/opensky/#stargazing)
+[![Play the 3 minute 40 second Liaq desktop demo on Linux](docs/demo/stargazing-preview.jpg)](https://github.com/KaiKie-labs/liaq-desktop#stargazing)
 
-[**Watch with captions · 3 min 40 s**](https://saadkamal.github.io/opensky/#stargazing) · [MP4](https://saadkamal.github.io/opensky/demo/stargazing.mp4) · [How I recorded it and image credits](https://saadkamal.github.io/opensky/#recording)
+[**Watch with captions · 3 min 40 s**](https://github.com/KaiKie-labs/liaq-desktop#stargazing) · [MP4](https://github.com/KaiKie-labs/liaq-desktop/releases/download/v0.9.18/stargazing.mp4) · [How I recorded it and image credits](https://github.com/KaiKie-labs/liaq-desktop#recording)
 
 I edited together several real Linux runs, shortened the waits and added a voiceover. For unedited timings, see [the latency tests](#how-fast-is-it).
 
@@ -188,7 +188,7 @@ These screenshots show Liaq on macOS with sample data. [See every screen](design
 
 All 20 warm scrolls went the right way in **262–271 ms**. I used generated speech on an M3 Max. A real microphone, OS input and physical display add work. Finding a button or finishing a task takes a different test.
 
-**[Get the same setup, see how it works and rerun the test →](docs/fast-voice.md)** · [Raw data](docs/benchmarks/README.md) · [Engineering blog](https://saadkamal.github.io/opensky/inside-opensky/)
+**[Get the same setup, see how it works and rerun the test →](docs/fast-voice.md)** · [Raw data](docs/benchmarks/README.md) · [Engineering blog](https://github.com/KaiKie-labs/liaq-desktop/tree/main/docs/inside-opensky)
 
 ### Which setup should I use?
 
@@ -347,7 +347,7 @@ Try **“Point to the mute button.”** Liaq can mark the control on screen. It 
 Use Node.js 24 and npm. On Linux, install the [desktop tools](docs/linux.md) first.
 
 ```sh
-git clone https://github.com/saadkamal/opensky.git
+git clone https://github.com/KaiKie-labs/liaq-desktop.git
 cd opensky
 node scripts/check-lockfile.js
 npm ci --ignore-scripts
@@ -366,9 +366,13 @@ npm start
 | `npm run dist`                 | Build installers and archives for your platform.                                                                                        |
 | `npm run test:local -- ollama` | [Test a local model](docs/latency.md#local-models) on the sample screenshots.                                                           |
 
-If you try Liaq on a new desktop, I’d love to hear which shortcuts worked and whether the clicks landed where you expected. [Report a bug](https://github.com/saadkamal/opensky/issues/new?template=bug.yml) or [find your way around the code](CONTRIBUTING.md).
+If you try Liaq on a new desktop, I’d love to hear which shortcuts worked and whether the clicks landed where you expected. [Report a bug](https://github.com/KaiKie-labs/liaq-desktop/issues/new?template=bug.yml) or [find your way around the code](CONTRIBUTING.md).
 
 I built Liaq with **[GPT-6.3 Astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra) in Codex**. Astra wrote the app and tests, helped me cut latency and packaged the builds for all three platforms. [You choose the model](#choose-a-connection) when you run it.
+
+---
+
+Built by **KaiKie-labs**. Find us on GitHub: [KaiKie-labs](https://github.com/KaiKie-labs).
 
 ## License
 
